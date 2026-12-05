@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-05T03:40:20.578Z",
- "checked": "2026-12-05T03:40:20.578Z",
+ "updated": "2026-12-05T13:26:01.348Z",
+ "checked": "2026-12-05T13:26:01.348Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 80,
+   "got": 77,
    "count": 40
   },
   {
@@ -47,8 +47,80 @@
  ],
  "items": [
   {
-   "t": "健全网络生态治理长效机制",
+   "t": "求是网评论员：健全网络生态治理长效机制",
    "u": "https://www.qstheory.cn/20261205/a196af755a0e4ef8be984d6e5129f64d/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "维护宪法权威弘扬宪法精神",
+   "u": "https://www.qstheory.cn/20261205/5164071447bd4b8cb23e991be2a43e19/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "人类发展指数跃上新台阶，中国何以做到？",
+   "u": "https://www.qstheory.cn/20261205/f44b8206cab2462dadb0f6d80ceb9116/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "俄外长将率代表团出席在美举行的二十国集团峰会",
+   "u": "https://www.qstheory.cn/20261205/28a77e26f40249f4a731411790e05464/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "中国驻法使馆：法方涉我外交人员间谍言论纯属无中生有",
+   "u": "https://www.qstheory.cn/20261205/92ce2432fe1a41f380f59eaf6156a43e/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "教育部：我国中小学幼儿园在校生2.2亿人，义务教育阶段教师近九成本科及以上学历",
+   "u": "https://www.qstheory.cn/20261205/5c383a7564f94a239b5ce33850c415b4/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "国家文物局成功追索中国被盗文物",
+   "u": "https://www.qstheory.cn/20261205/9b5a061e72d849b5a8d0985ef60f830c/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "事关内幕交易，证监会公开征求意见",
+   "u": "https://www.qstheory.cn/20261205/05711e265f2d4641b78f95ada648e7e7/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+   "u": "https://www.qstheory.cn/20261205/bb3958434cd44994bfbbae42488e20ec/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "世界最快高铁列车完成设计定型",
+   "u": "https://www.qstheory.cn/20261205/4f46513cf75f4f3a957862ea608bb258/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "新华社快讯：海军参加第十六届中国航展舰艇编队抵达珠海",
+   "u": "https://www.qstheory.cn/20261205/ae5eb828c3f3442092b2f4e4c668af5e/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "规范“一把手”履职用权的特殊重要性",
+   "u": "https://www.qstheory.cn/20261205/2507e90bb7d34845a83410fcd3908d63/c.html",
+   "d": "2026-12-05",
+   "s": "qstheory"
+  },
+  {
+   "t": "网络生态治理面临新形势",
+   "u": "https://www.qstheory.cn/20261205/e1b198090d1548c7a95c38cca639e941/c.html",
    "d": "2026-12-05",
    "s": "qstheory"
   },
@@ -191,7 +263,7 @@
    "s": "qstheory"
   },
   {
-   "t": "求是网评论员：网络生态治理，何以具有特殊重要性",
+   "t": "网络生态治理，何以具有特殊重要性",
    "u": "https://www.qstheory.cn/20261203/5b6838ee4cc5443bb409a90a01f0c919/c.html",
    "d": "2026-12-03",
    "s": "qstheory"
@@ -212,78 +284,6 @@
    "t": "习近平和彭丽媛同金正恩夫妇茶叙",
    "u": "https://www.qstheory.cn/20261202/6609f950978e48038b9998ebec74ed7f/c.html",
    "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平复信“读懂中国之友”",
-   "u": "https://www.qstheory.cn/20261202/8d5cb315d6b24577a48a57dd2dc21eca/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平总书记重要指示为加强新时代法治宣传教育指明方向",
-   "u": "https://www.qstheory.cn/20261202/be920b638b2142abaadfe2c92543e2cd/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "加强干部管理监督",
-   "u": "https://www.qstheory.cn/20261202/ba2a33636e98464694663220186ac532/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》",
-   "u": "https://www.qstheory.cn/20261202/6464b6edca874164a38422fc1595ffa2/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录",
-   "u": "https://www.qstheory.cn/20261202/20adc0a0da7d4cfe8971783a17439e0d/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "商务部：坚决反对美发布所谓中国“商业风险提示”",
-   "u": "https://www.qstheory.cn/20261202/67cff5ad06a84af1952a2dcc9ec23af1/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "国家广播电视总局：推进微短剧专项治理",
-   "u": "https://www.qstheory.cn/20261202/102d211c151f458b9de015be0b42a5ae/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "让百姓出行更畅通、更有序、更安全",
-   "u": "https://www.qstheory.cn/20261202/d55d2b3ce5e24056b86e88707b043b6e/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "最新一期党中央机关刊重点文章导读来了",
-   "u": "https://www.qstheory.cn/20261202/8a7d5d34b6394f8b972ce565d220335d/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "整治网络乱象：怎么看、怎么办？",
-   "u": "https://www.qstheory.cn/20261202/4909e0bc39694a73828f98288c0668af/c.html",
-   "d": "2026-12-02",
-   "s": "qstheory"
-  },
-  {
-   "t": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
-   "u": "https://www.qstheory.cn/20261201/b5884d868e324c81b2a9a24b6e7baeb9/c.html",
-   "d": "2026-12-01",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
-   "u": "https://www.qstheory.cn/20261201/099d9972e9bd4287a1d7b4fe5e226387/c.html",
-   "d": "2026-12-01",
    "s": "qstheory"
   },
   {
