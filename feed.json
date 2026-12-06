@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-05T13:26:01.348Z",
- "checked": "2026-12-05T13:26:01.348Z",
+ "updated": "2026-12-06T03:17:11.146Z",
+ "checked": "2026-12-06T03:17:11.146Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 77,
+   "got": 78,
    "count": 40
   },
   {
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 36,
+   "got": 38,
    "count": 40
   },
   {
@@ -41,11 +41,59 @@
    "name": "人民网·观点",
    "home": "http://opinion.people.com.cn/",
    "ok": true,
-   "got": 54,
+   "got": 53,
    "count": 40
   }
  ],
  "items": [
+  {
+   "t": "习近平总书记同文艺工作者的故事",
+   "u": "https://www.qstheory.cn/20261206/31b8ad8191e54ab2a138a24026e8ffd5/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
+  {
+   "t": "维护宪法权威弘扬宪法精神",
+   "u": "https://www.qstheory.cn/20261206/3fdd49f9e7a646e6ab680525108dc028/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
+  {
+   "t": "强化市场驱动 落实全面节约",
+   "u": "https://www.qstheory.cn/20261206/5b4ebddc24e84ef8a313bd2840e28839/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
+  {
+   "t": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+   "u": "https://www.qstheory.cn/20261206/25de7d8c109b4e029c1a18b8aa07ede6/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国专精特新“小巨人”企业超1.9万家",
+   "u": "https://www.qstheory.cn/20261206/94b0e06ee68c4b51b0b48985100fa879/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国首次完成海拔3000米以上交流特高压带电作业",
+   "u": "https://www.qstheory.cn/20261206/d40520abe9b240dba8f5472bc07a6f96/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
+  {
+   "t": "中国新型CR450动车组完成设计定型",
+   "u": "https://www.qstheory.cn/20261206/6fbeb4fc638643aeb3e6aabd30608079/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
+  {
+   "t": "“中餐”等60项非遗列入联合国教科文组织非遗名录",
+   "u": "https://www.qstheory.cn/20261206/b8fc479441234b46aa04ec89746c9b4a/c.html",
+   "d": "2026-12-06",
+   "s": "qstheory"
+  },
   {
    "t": "求是网评论员：健全网络生态治理长效机制",
    "u": "https://www.qstheory.cn/20261205/a196af755a0e4ef8be984d6e5129f64d/c.html",
@@ -236,54 +284,6 @@
    "t": "国家市场监督管理总局：多措并举持续反垄断",
    "u": "https://www.qstheory.cn/20261203/f07dcc95edb647b799f37d49131ee0c9/c.html",
    "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国卫星网络有了新的高速通信技术方案",
-   "u": "https://www.qstheory.cn/20261203/b24ceecfe961483e83bf3f4187037270/c.html",
-   "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "拟服务超2万家，人工智能赋能中小企业全国行启动",
-   "u": "https://www.qstheory.cn/20261203/b341a306bbcb4da28fa2de154a916dd4/c.html",
-   "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国拟制定标准规范人形机器人伦理设计要求",
-   "u": "https://www.qstheory.cn/20261203/cc198c2b8c88424d9f3e36a2aefc0379/c.html",
-   "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "国务院国资委启动“十五五”中央企业创新联合体升级行动",
-   "u": "https://www.qstheory.cn/20261203/b1e7f7800a52490cb199652f7e69bf92/c.html",
-   "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "网络生态治理，何以具有特殊重要性",
-   "u": "https://www.qstheory.cn/20261203/5b6838ee4cc5443bb409a90a01f0c919/c.html",
-   "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "弘扬社会主义法治精神",
-   "u": "https://www.qstheory.cn/20261203/25f18270467f413287d2439741a91670/c.html",
-   "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "深刻领悟习近平党建思想的科学思想方法",
-   "u": "https://www.qstheory.cn/20261203/d5e33f9a36224890aff27779bfb36c94/c.html",
-   "d": "2026-12-03",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平和彭丽媛同金正恩夫妇茶叙",
-   "u": "https://www.qstheory.cn/20261202/6609f950978e48038b9998ebec74ed7f/c.html",
-   "d": "2026-12-02",
    "s": "qstheory"
   },
   {
@@ -527,8 +527,26 @@
    "s": "12371"
   },
   {
+   "t": "把生态优势转化为经济优势",
+   "u": "http://theory.people.com.cn/n1/2026/1206/c40531-40846415.html",
+   "d": "2026-12-06",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1206/c40531-40846421.html",
+   "d": "2026-12-06",
+   "s": "theory"
+  },
+  {
    "t": "量质齐发力 壮大新兴支柱产业",
    "u": "http://theory.people.com.cn/n1/2026/1205/c40531-40846158.html",
+   "d": "2026-12-05",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1205/c40531-40846211.html",
    "d": "2026-12-05",
    "s": "theory"
   },
@@ -749,22 +767,10 @@
    "s": "theory"
   },
   {
-   "t": "“十五五”规划纲要提出，“加强新时代农村精神文明建设，繁荣发展乡村文化，实施文明乡风建设工程。持续整治农村高额彩礼。保护传承乡村文化遗产，加强乡土建筑和传统村落保护，赓续农耕文明。",
-   "u": "http://theory.people.com.cn/n1/2026/1201/c40531-40843476.html",
-   "d": "2026-12-01",
-   "s": "theory"
-  },
-  {
-   "t": "田培炎主讲“形势任务报告会” 宣讲党的二十届五中全会精神",
-   "u": "http://theory.people.com.cn/n1/2026/1201/c40531-40843741.html",
-   "d": "2026-12-01",
-   "s": "theory"
-  },
-  {
-   "t": "推进创新合作 助力建设亚太共同体",
-   "u": "http://theory.people.com.cn/n1/2026/1201/c40531-40843477.html",
-   "d": "2026-12-01",
-   "s": "theory"
+   "t": "厚植为民情怀 淬炼党性成色",
+   "u": "http://dangjian.people.com.cn/n1/2026/1206/c117092-40846397.html",
+   "d": "2026-12-06",
+   "s": "dangjian"
   },
   {
    "t": "增强党在新兴领域号召力凝聚力影响力（学习贯彻党的二十…",
@@ -1001,10 +1007,10 @@
    "s": "dangjian"
   },
   {
-   "t": "纠正作风问题“小节论”“特殊论”",
-   "u": "http://dangjian.people.com.cn/n1/2026/1130/c117092-40842768.html",
-   "d": "2026-11-30",
-   "s": "dangjian"
+   "t": "人民锐评：中餐这锅“老汤”是怎么熬出来的",
+   "u": "http://opinion.people.com.cn/n1/2026/1206/c436867-40846399.html",
+   "d": "2026-12-06",
+   "s": "opinion"
   },
   {
    "t": "人民锐评：食品可代工，责任别“甩锅”",
@@ -1043,7 +1049,7 @@
    "s": "opinion"
   },
   {
-   "t": "同乘发展快车 共享发展机遇（和音）",
+   "t": "同乘发展快车 共享发展机遇",
    "u": "http://opinion.people.com.cn/n1/2026/1203/c461529-40844685.html",
    "d": "2026-12-03",
    "s": "opinion"
@@ -1238,12 +1244,6 @@
    "t": "人民锐评：取消超时扣款，算法可以多点温度",
    "u": "http://opinion.people.com.cn/n1/2026/1130/c436867-40843206.html",
    "d": "2026-11-30",
-   "s": "opinion"
-  },
-  {
-   "t": "世界的目光，聚焦粤港澳大湾区。 日前，亚太经合组织（APEC）第三十三次领导人非正式会议在广东深圳举行。当前，国际形势变乱交织，世界经济增长动能不足，单边主义、保护主义甚嚣尘上。",
-   "u": "http://opinion.people.com.cn/n1/2026/1129/c461529-40842206.html",
-   "d": "2026-11-29",
    "s": "opinion"
   }
  ]
