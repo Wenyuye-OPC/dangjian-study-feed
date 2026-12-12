@@ -1,8 +1,8 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-11T11:35:51.772Z",
- "checked": "2026-12-11T11:35:51.772Z",
+ "updated": "2026-12-12T11:52:03.672Z",
+ "checked": "2026-12-12T11:52:03.672Z",
  "sources": [
   {
    "id": "qstheory",
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 39,
+   "got": 35,
    "count": 40
   },
   {
@@ -33,7 +33,7 @@
    "name": "人民网·党建",
    "home": "http://dangjian.people.com.cn/",
    "ok": true,
-   "got": 44,
+   "got": 43,
    "count": 40
   },
   {
@@ -47,7 +47,79 @@
  ],
  "items": [
   {
-   "t": "应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会",
+   "t": "同舟共济 共赴新程——写在习近平主席应邀赴美国出席二十国集团领导人第二十一次峰会之际",
+   "u": "https://www.qstheory.cn/20261212/70cce1b0cd4943159b3b057db1387df7/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "外交部介绍习近平主席出席二十国集团领导人峰会安排",
+   "u": "https://www.qstheory.cn/20261212/ed216825a30d4ae989d5ba5a14ac7f49/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平主席赴美国出席二十国集团领导人峰会前瞻",
+   "u": "https://www.qstheory.cn/20261212/532acacdf3bb4145b32ff4eb589ee117/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "不断续写“两大奇迹”新篇章",
+   "u": "https://www.qstheory.cn/20261212/0062d5cac130427cb338a5f1f009926d/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "不断开创文艺事业繁荣发展新局面",
+   "u": "https://www.qstheory.cn/20261212/b96b83bd136e418ead44b2696f5e62cf/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "以战略全局眼光把握经济工作重大问题",
+   "u": "https://www.qstheory.cn/20261212/b6a99c2eacd04d8a9a4cb4968b31bc24/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "14446.9亿斤 “十五五”开局之年我国粮食再获丰收",
+   "u": "https://www.qstheory.cn/20261212/8a9c101325d749179f10e04fda22f576/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "18部门联合印发《家庭教育发展“十五五”规划》",
+   "u": "https://www.qstheory.cn/20261212/7d69d4a5b9644de392fb2390dcd43764/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
+   "u": "https://www.qstheory.cn/20261212/a241e36542dd4e3482527fc7afe74b60/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "关系肉、盐、奶等 23项食品安全新国标“亮相”",
+   "u": "https://www.qstheory.cn/20261212/ad83538b8b4d4199a224c2d61adcb2d1/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "冷空气频繁 中东部将出现持续低温雨雪冰冻天气",
+   "u": "https://www.qstheory.cn/20261212/fc1d74f598384b5699a7f4c486f5a70c/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "推动经济持续向新向优向好发展",
+   "u": "https://www.qstheory.cn/20261212/674c28d8f5024574818ac7251e5ad444/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平将赴美国出席二十国集团领导人峰会",
    "u": "https://www.qstheory.cn/20261211/cc2c92cf1d95473394d927b11b261595/c.html",
    "d": "2026-12-11",
    "s": "qstheory"
@@ -149,6 +221,12 @@
    "s": "qstheory"
   },
   {
+   "t": "美丽中国行 | 一声猿啼 一簇源火",
+   "u": "https://www.qstheory.cn/20261211/5a92de96bf9a40f1bb22e5c417a22020/c.html",
+   "d": "2026-12-11",
+   "s": "qstheory"
+  },
+  {
    "t": "持续深化要素市场化改革",
    "u": "https://www.qstheory.cn/20261210/af17aab3372b437da337f7b479869b47/c.html",
    "d": "2026-12-10",
@@ -206,84 +284,6 @@
    "t": "北京市消协发布80款羽绒服比较试验结果",
    "u": "https://www.qstheory.cn/20261210/9ed729aafb6144dcaa4c33bf587059bc/c.html",
    "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
-   "u": "https://www.qstheory.cn/20261210/b61d0a23bd04419bb525d7251123a298/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "美联储宣布加息25个基点 上调利率预测",
-   "u": "https://www.qstheory.cn/20261210/00d7a45f9c6646b9b7adeda839d61e7d/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "同质化竞争的生成演化有其内在逻辑与成因",
-   "u": "https://www.qstheory.cn/20261210/b2de3d0830f843f4ad6ae6bed4010ac5/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "读懂老子的“道”",
-   "u": "https://www.qstheory.cn/20261210/64c9ce457977410c87fba73a522856e3/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "如何理解全面加强学校党建工作的重大意义",
-   "u": "https://www.qstheory.cn/20261210/5cc649f0e0fd4a668c72240b6db5398b/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
-   "u": "https://www.qstheory.cn/20261209/9b96fe7165ab47cea20b475c27173d03/c.html",
-   "d": "2026-12-09",
-   "s": "qstheory"
-  },
-  {
-   "t": "构筑起新时代的文艺高峰",
-   "u": "https://www.qstheory.cn/20261209/c1e6121ed41e48f397cb07ccd3f35dcd/c.html",
-   "d": "2026-12-09",
-   "s": "qstheory"
-  },
-  {
-   "t": "深化反腐败国际合作",
-   "u": "https://www.qstheory.cn/20261209/db440b1803a64a0bae57e89d802d798d/c.html",
-   "d": "2026-12-09",
-   "s": "qstheory"
-  },
-  {
-   "t": "以科技创新拓展新质生产力发展广阔空间",
-   "u": "https://www.qstheory.cn/20261209/5a74679e56954e88a74c07e69f38a688/c.html",
-   "d": "2026-12-09",
-   "s": "qstheory"
-  },
-  {
-   "t": "用药“清单”一目了然 个人医保云功能上新",
-   "u": "https://www.qstheory.cn/20261209/aae8d11a159c4371849d5339ae44df41/c.html",
-   "d": "2026-12-09",
-   "s": "qstheory"
-  },
-  {
-   "t": "“入世”二十五年，与全球市场共成长",
-   "u": "https://www.qstheory.cn/20261209/6f2277acf7a84bc6bd5f03c4a2645b06/c.html",
-   "d": "2026-12-09",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国将出台超400项重点消费品国标",
-   "u": "https://www.qstheory.cn/20261209/1d02a411248540a0856d2296325cc06e/c.html",
-   "d": "2026-12-09",
-   "s": "qstheory"
-  },
-  {
-   "t": "国防部新闻发言人就近期涉军问题答记者问",
-   "u": "https://www.qstheory.cn/20261209/9160defeee2a4aa0b621ca3a2dda06f7/c.html",
-   "d": "2026-12-09",
    "s": "qstheory"
   },
   {
@@ -527,6 +527,12 @@
    "s": "12371"
   },
   {
+   "t": "以战略全局眼光把握经济工作重大问题",
+   "u": "http://theory.people.com.cn/n1/2026/1212/c40531-40850018.html",
+   "d": "2026-12-12",
+   "s": "theory"
+  },
+  {
    "t": "增强新时代廉洁文化建设针对性有效性（学习贯彻党的二十届五中全会精神）",
    "u": "http://theory.people.com.cn/n1/2026/1211/c40531-40849551.html",
    "d": "2026-12-11",
@@ -581,13 +587,19 @@
    "s": "theory"
   },
   {
-   "t": "加强对权力运行的制约和监督（学习贯彻党的二十届五中全会精神）",
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1211/c40531-40849547.html",
+   "d": "2026-12-11",
+   "s": "theory"
+  },
+  {
+   "t": "加强对权力运行的制约和监督（学习贯彻…",
    "u": "http://theory.people.com.cn/n1/2026/1210/c40531-40848856.html",
    "d": "2026-12-10",
    "s": "theory"
   },
   {
-   "t": "发展新质生产力需处理好质态和业态的关系（专题深思）",
+   "t": "| 发展新质生产力需处理好质态和业态的关系",
    "u": "http://theory.people.com.cn/n1/2026/1210/c40531-40848855.html",
    "d": "2026-12-10",
    "s": "theory"
@@ -755,16 +767,10 @@
    "s": "theory"
   },
   {
-   "t": "夯实词元经济的制度基础",
-   "u": "http://theory.people.com.cn/n1/2026/1208/c40531-40847509.html",
-   "d": "2026-12-08",
-   "s": "theory"
-  },
-  {
-   "t": "完善党的各级组织贯通机制（学习贯彻党…",
-   "u": "http://theory.people.com.cn/n1/2026/1207/c40531-40846879.html",
-   "d": "2026-12-07",
-   "s": "theory"
+   "t": "加强党性修养需要常修常炼",
+   "u": "http://dangjian.people.com.cn/n1/2026/1212/c117092-40850044.html",
+   "d": "2026-12-12",
+   "s": "dangjian"
   },
   {
    "t": "增强新时代廉洁文化建设针对性有效性（学习贯彻党的二十…",
@@ -1001,10 +1007,22 @@
    "s": "dangjian"
   },
   {
-   "t": "提高领导班子决策水平",
-   "u": "http://dangjian.people.com.cn/n1/2026/1207/c117092-40846854.html",
-   "d": "2026-12-07",
-   "s": "dangjian"
+   "t": "为共同发展汇聚合力 为全球治理注入信心（和音）",
+   "u": "http://opinion.people.com.cn/n1/2026/1212/c461529-40849913.html",
+   "d": "2026-12-12",
+   "s": "opinion"
+  },
+  {
+   "t": "培育和激发内需潜力",
+   "u": "http://opinion.people.com.cn/n1/2026/1212/c461529-40849910.html",
+   "d": "2026-12-12",
+   "s": "opinion"
+  },
+  {
+   "t": "不断开创文艺事业繁荣发展新局面",
+   "u": "http://opinion.people.com.cn/n1/2026/1212/c461529-40849909.html",
+   "d": "2026-12-12",
+   "s": "opinion"
   },
   {
    "t": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章（社论）",
@@ -1069,6 +1087,12 @@
   {
    "t": "壹时评：从省内到跨省，医保改革持续释放便民红利",
    "u": "http://opinion.people.com.cn/n1/2026/1211/c223228-40849783.html",
+   "d": "2026-12-11",
+   "s": "opinion"
+  },
+  {
+   "t": "壹时评：读懂高质量发展的底气和信心",
+   "u": "http://opinion.people.com.cn/n1/2026/1211/c223228-40849797.html",
    "d": "2026-12-11",
    "s": "opinion"
   },
@@ -1219,30 +1243,6 @@
   {
    "t": "劣势、优势与胜势",
    "u": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847953.html",
-   "d": "2026-12-09",
-   "s": "opinion"
-  },
-  {
-   "t": "从“两个时间”看开放中国吸引力（评论员观察）",
-   "u": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847954.html",
-   "d": "2026-12-09",
-   "s": "opinion"
-  },
-  {
-   "t": "把握好电力市场化改革的节奏（微观）",
-   "u": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847958.html",
-   "d": "2026-12-09",
-   "s": "opinion"
-  },
-  {
-   "t": "翻越心中的“山”（金台随笔）",
-   "u": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847956.html",
-   "d": "2026-12-09",
-   "s": "opinion"
-  },
-  {
-   "t": "爱种菜，种出了什么（暖闻热评）",
-   "u": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847955.html",
    "d": "2026-12-09",
    "s": "opinion"
   }
