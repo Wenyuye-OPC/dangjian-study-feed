@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-12T11:52:03.672Z",
- "checked": "2026-12-12T11:52:03.672Z",
+ "updated": "2026-12-13T09:41:05.731Z",
+ "checked": "2026-12-13T09:41:05.731Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 79,
+   "got": 81,
    "count": 40
   },
   {
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 35,
+   "got": 36,
    "count": 40
   },
   {
@@ -41,11 +41,77 @@
    "name": "人民网·观点",
    "home": "http://opinion.people.com.cn/",
    "ok": true,
-   "got": 59,
+   "got": 58,
    "count": 40
   }
  ],
  "items": [
+  {
+   "t": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+   "u": "https://www.qstheory.cn/20261213/5606f00bcee74f93aa569c608fb87131/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "从习近平主席G20时间读懂全球发展中的中国担当",
+   "u": "https://www.qstheory.cn/20261213/89dfed81676f460c9ab00a3af2354c89/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "促进共同发展 完善全球治理",
+   "u": "https://www.qstheory.cn/20261213/aa2873415afa4808a470e4034b69cdcc/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式",
+   "u": "https://www.qstheory.cn/20261213/371a41067cae47eb82a09ecb03e6c5e9/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "2026年中央经济工作会议侧记",
+   "u": "https://www.qstheory.cn/20261213/02a557bbd9864b80ad4190ec14b438b5/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "着力推动经济转型发展——论学习贯彻中央经济工作会议精神",
+   "u": "https://www.qstheory.cn/20261213/cd52d576c04a44e18369f13db43efc8f/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国新增4个“最佳旅游乡村”",
+   "u": "https://www.qstheory.cn/20261213/24f9a44e13b5485ab59f040c96de4d5b/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "商务部回应约谈通用汽车等美国车企",
+   "u": "https://www.qstheory.cn/20261213/c71496cd95ee421295d66f0ffce2b947/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "2026中国国际旅游交易会在海南举办",
+   "u": "https://www.qstheory.cn/20261213/f82e39713b66481ca893fc551da64b7a/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "《家庭教育发展“十五五”规划》印发",
+   "u": "https://www.qstheory.cn/20261213/9cc6dbfd384f4b55992a28f945867fef/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国居民医保个人缴费三年不涨 财政补助三年连涨",
+   "u": "https://www.qstheory.cn/20261213/f2090945116b4558875c4e16772c288a/c.html",
+   "d": "2026-12-13",
+   "s": "qstheory"
+  },
   {
    "t": "同舟共济 共赴新程——写在习近平主席应邀赴美国出席二十国集团领导人第二十一次峰会之际",
    "u": "https://www.qstheory.cn/20261212/70cce1b0cd4943159b3b057db1387df7/c.html",
@@ -115,6 +181,18 @@
   {
    "t": "推动经济持续向新向优向好发展",
    "u": "https://www.qstheory.cn/20261212/674c28d8f5024574818ac7251e5ad444/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "切实增强高质量发展的底气和信心",
+   "u": "https://www.qstheory.cn/20261212/4059f48263e647f7a6bd58cb58ef11a1/c.html",
+   "d": "2026-12-12",
+   "s": "qstheory"
+  },
+  {
+   "t": "破解同质化竞争要坚持综合施策、系统发力",
+   "u": "https://www.qstheory.cn/20261212/20ee9494853545d2bc2a841debba1b6d/c.html",
    "d": "2026-12-12",
    "s": "qstheory"
   },
@@ -206,84 +284,6 @@
    "t": "汇聚全国统一大市场建设强大合力",
    "u": "https://www.qstheory.cn/20261211/a7fcd2a3e4df4faebfab4837a4d26b8e/c.html",
    "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "促进网络平台健康规范发展五项建议",
-   "u": "https://www.qstheory.cn/20261211/141edcc19e7f4317bf10267a77f60534/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "从“帝”到“天”，一个字背后的思想跃升",
-   "u": "https://www.qstheory.cn/20261211/d66a8a022be04786b7dd5984f70f1346/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "美丽中国行 | 一声猿啼 一簇源火",
-   "u": "https://www.qstheory.cn/20261211/5a92de96bf9a40f1bb22e5c417a22020/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "持续深化要素市场化改革",
-   "u": "https://www.qstheory.cn/20261210/af17aab3372b437da337f7b479869b47/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "中央经济工作会议在北京举行 习近平发表重要讲话",
-   "u": "https://www.qstheory.cn/20261210/4928b7ad231e48bc8447618589c975fd/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平总书记重要讲话为我国文艺事业繁荣发展指明方向",
-   "u": "https://www.qstheory.cn/20261210/034a41c6514f4889907a3a6bbe2ff9b5/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "不断开创以中国式现代化全面推进强国建设、民族复兴伟业新局面",
-   "u": "https://www.qstheory.cn/20261210/41f0c9b7decc4991a4ac9b340c3aa75c/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "加强对权力运行的制约和监督",
-   "u": "https://www.qstheory.cn/20261210/b7918075934a4d6e931229b57797a5e1/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "涵养风清气正的高校育人生态",
-   "u": "https://www.qstheory.cn/20261210/a652c11893d944af874f2380d2997733/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "中国经济在攻坚克难中稳健前行",
-   "u": "https://www.qstheory.cn/20261210/76d02cd510ae44faacc17cdf7a710521/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "CPI温和上涨 PPI涨幅有所回落",
-   "u": "https://www.qstheory.cn/20261210/50fd2aa55e364033ba8e4998314faa6c/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国成功发射遥感五十六号22-27星",
-   "u": "https://www.qstheory.cn/20261210/e28ef5471b70419bb1d7dec9c8f58993/c.html",
-   "d": "2026-12-10",
-   "s": "qstheory"
-  },
-  {
-   "t": "北京市消协发布80款羽绒服比较试验结果",
-   "u": "https://www.qstheory.cn/20261210/9ed729aafb6144dcaa4c33bf587059bc/c.html",
-   "d": "2026-12-10",
    "s": "qstheory"
   },
   {
@@ -527,8 +527,20 @@
    "s": "12371"
   },
   {
+   "t": "中国创新红利给世界带来新机遇",
+   "u": "http://theory.people.com.cn/n1/2026/1213/c40531-40850269.html",
+   "d": "2026-12-13",
+   "s": "theory"
+  },
+  {
    "t": "以战略全局眼光把握经济工作重大问题",
    "u": "http://theory.people.com.cn/n1/2026/1212/c40531-40850018.html",
+   "d": "2026-12-12",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1212/c40531-40850012.html",
    "d": "2026-12-12",
    "s": "theory"
   },
@@ -755,16 +767,10 @@
    "s": "theory"
   },
   {
-   "t": "加快推进国家安全体系和能力现代化",
-   "u": "http://theory.people.com.cn/n1/2026/1208/c40531-40847506.html",
-   "d": "2026-12-08",
-   "s": "theory"
-  },
-  {
-   "t": "加强企业主导的产学研融通创新",
-   "u": "http://theory.people.com.cn/n1/2026/1208/c40531-40847508.html",
-   "d": "2026-12-08",
-   "s": "theory"
+   "t": "带着正确政绩观干事创业",
+   "u": "http://dangjian.people.com.cn/n1/2026/1213/c117092-40850253.html",
+   "d": "2026-12-13",
+   "s": "dangjian"
   },
   {
    "t": "加强党性修养需要常修常炼",
@@ -1001,10 +1007,10 @@
    "s": "dangjian"
   },
   {
-   "t": "完善党的各级组织贯通机制（学习贯彻党的二十届五中全会…",
-   "u": "http://dangjian.people.com.cn/n1/2026/1207/c117092-40846883.html",
-   "d": "2026-12-07",
-   "s": "dangjian"
+   "t": "人民锐评:“试飞英雄”三句遗书何以让人泪目",
+   "u": "http://opinion.people.com.cn/n1/2026/1213/c436867-40850319.html",
+   "d": "2026-12-13",
+   "s": "opinion"
   },
   {
    "t": "为共同发展汇聚合力 为全球治理注入信心（和音）",
@@ -1021,6 +1027,12 @@
   {
    "t": "不断开创文艺事业繁荣发展新局面",
    "u": "http://opinion.people.com.cn/n1/2026/1212/c461529-40849909.html",
+   "d": "2026-12-12",
+   "s": "opinion"
+  },
+  {
+   "t": "人民锐评：读懂购物车里的2026",
+   "u": "http://opinion.people.com.cn/n1/2026/1212/c436867-40850023.html",
    "d": "2026-12-12",
    "s": "opinion"
   },
@@ -1231,18 +1243,6 @@
   {
    "t": "人民锐评：工业废渣铺进小区，谁之过？",
    "u": "http://opinion.people.com.cn/n1/2026/1209/c436867-40848276.html",
-   "d": "2026-12-09",
-   "s": "opinion"
-  },
-  {
-   "t": "环球时报社评：回看珍珠港事件，怎可避谈日本？",
-   "u": "http://opinion.people.com.cn/n1/2026/1209/c462004-40848109.html",
-   "d": "2026-12-09",
-   "s": "opinion"
-  },
-  {
-   "t": "劣势、优势与胜势",
-   "u": "http://opinion.people.com.cn/n1/2026/1209/c461529-40847953.html",
    "d": "2026-12-09",
    "s": "opinion"
   }
