@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-14T01:57:26.663Z",
- "checked": "2026-12-14T01:57:26.663Z",
+ "updated": "2026-12-14T20:59:38.689Z",
+ "checked": "2026-12-14T20:59:38.689Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 81,
+   "got": 77,
    "count": 40
   },
   {
@@ -17,7 +17,7 @@
    "name": "共产党员网",
    "home": "https://www.12371.cn/",
    "ok": true,
-   "got": 15,
+   "got": 14,
    "count": 40
   },
   {
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 37,
+   "got": 36,
    "count": 40
   },
   {
@@ -33,7 +33,7 @@
    "name": "人民网·党建",
    "home": "http://dangjian.people.com.cn/",
    "ok": true,
-   "got": 44,
+   "got": 43,
    "count": 40
   },
   {
@@ -97,6 +97,108 @@
   {
    "t": "世界变局中，看见中国经济的确定性力量",
    "u": "https://www.qstheory.cn/20261214/e78befd932ca424abfd69cb93a05c9dd/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平会见德国总理默茨",
+   "u": "https://www.qstheory.cn/20261214/f83ae6eba5854210a61540881bfff73b/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+   "u": "https://www.qstheory.cn/20261214/06b12aa5b60a46d9953bbed00f1b7a95/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "特朗普连发两帖欢迎",
+   "u": "https://www.qstheory.cn/20261214/f381b10e953f4719993d543bb38f0e3f/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平致电祝贺巴罗当选连任冈比亚总统",
+   "u": "https://www.qstheory.cn/20261214/c3dac8e4afa641e89c4953e93baab4ce/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
+   "u": "https://www.qstheory.cn/20261214/cbd33ef88ff240b4b20711b07e998c4c/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+   "u": "https://www.qstheory.cn/20261214/4fd1e5aa88be42e1a0bc86e9ee908c7a/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "新华社快讯：习近平会见德国总理默茨",
+   "u": "https://www.qstheory.cn/20261214/96e7d221f2ed44c9b3f7a2ee66e3fc2c/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+   "u": "https://www.qstheory.cn/20261214/36e1fca97efb4e5eb89e5cf7f9e95d0d/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "珍爱和平 砥砺奋进——全国各地举行南京大屠杀死难者国家公祭日悼念活动",
+   "u": "https://www.qstheory.cn/20261214/992e94dbe1fd4f60b84fee1573289444/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "农业农村部部署行动应对超强厄尔尼诺",
+   "u": "https://www.qstheory.cn/20261214/eac818c2c24a4bfe92e921bcbb69743f/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "中国侨联海外华文媒体采访活动走进广西",
+   "u": "https://www.qstheory.cn/20261214/b70172e69794431f978d794ed90c2860/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "黄河进入本年度封河关键期",
+   "u": "https://www.qstheory.cn/20261214/f3028784efea481faaa6a9a524c027da/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "超55万人观展 第十六届中国航展落幕",
+   "u": "https://www.qstheory.cn/20261214/d314d10c22b1451c89a21d6643ae862c/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "德国选择党何以突破政治“防火墙”",
+   "u": "https://www.qstheory.cn/20261214/bf48de568c90448f96b81c279205dba9/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "当前全球气候治理的困境",
+   "u": "https://www.qstheory.cn/20261214/623c431e1557499a979ea83bd1279336/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "全球气候治理的曲折历程",
+   "u": "https://www.qstheory.cn/20261214/e607b963ad12430cbacb96def1b0de0c/c.html",
+   "d": "2026-12-14",
+   "s": "qstheory"
+  },
+  {
+   "t": "金文中的“册命”，一套任命书里的治国密码",
+   "u": "https://www.qstheory.cn/20261214/ac6070ffcd0e4b998b07dedeb5796ec3/c.html",
    "d": "2026-12-14",
    "s": "qstheory"
   },
@@ -185,106 +287,10 @@
    "s": "qstheory"
   },
   {
-   "t": "不断续写“两大奇迹”新篇章",
-   "u": "https://www.qstheory.cn/20261212/0062d5cac130427cb338a5f1f009926d/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "不断开创文艺事业繁荣发展新局面",
-   "u": "https://www.qstheory.cn/20261212/b96b83bd136e418ead44b2696f5e62cf/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "以战略全局眼光把握经济工作重大问题",
-   "u": "https://www.qstheory.cn/20261212/b6a99c2eacd04d8a9a4cb4968b31bc24/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "14446.9亿斤 “十五五”开局之年我国粮食再获丰收",
-   "u": "https://www.qstheory.cn/20261212/8a9c101325d749179f10e04fda22f576/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "18部门联合印发《家庭教育发展“十五五”规划》",
-   "u": "https://www.qstheory.cn/20261212/7d69d4a5b9644de392fb2390dcd43764/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
-   "u": "https://www.qstheory.cn/20261212/a241e36542dd4e3482527fc7afe74b60/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "关系肉、盐、奶等 23项食品安全新国标“亮相”",
-   "u": "https://www.qstheory.cn/20261212/ad83538b8b4d4199a224c2d61adcb2d1/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "冷空气频繁 中东部将出现持续低温雨雪冰冻天气",
-   "u": "https://www.qstheory.cn/20261212/fc1d74f598384b5699a7f4c486f5a70c/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "推动经济持续向新向优向好发展",
-   "u": "https://www.qstheory.cn/20261212/674c28d8f5024574818ac7251e5ad444/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "切实增强高质量发展的底气和信心",
-   "u": "https://www.qstheory.cn/20261212/4059f48263e647f7a6bd58cb58ef11a1/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "破解同质化竞争要坚持综合施策、系统发力",
-   "u": "https://www.qstheory.cn/20261212/20ee9494853545d2bc2a841debba1b6d/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "正能量如何赢得大流量",
-   "u": "https://www.qstheory.cn/20261212/6b76f3d661764e9293f0db6325fc1121/c.html",
-   "d": "2026-12-12",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平将赴美国出席二十国集团领导人峰会",
-   "u": "https://www.qstheory.cn/20261211/cc2c92cf1d95473394d927b11b261595/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "“十五五”开局之年，总书记引领中国经济破浪前行",
-   "u": "https://www.qstheory.cn/20261211/a67f9558bb044c3bacb2af2dcd8a9b5b/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "为铸就中华文化新辉煌作出更大贡献——习近平总书记重要讲话激励广大文艺工作者勇担使命开新局",
-   "u": "https://www.qstheory.cn/20261211/cfe1c15148024c149b85a12499dd9e64/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
-   "u": "https://www.qstheory.cn/20261211/8234c69ad0384e3681add066b4794e3b/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
-  },
-  {
-   "t": "增强新时代廉洁文化建设针对性有效性",
-   "u": "https://www.qstheory.cn/20261211/a17f5a2d914a46579b229ee7f737a877/c.html",
-   "d": "2026-12-11",
-   "s": "qstheory"
+   "t": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
+   "u": "https://www.12371.cn/2026/12/14/ARTI1797241566219949.shtml",
+   "d": "2026-12-14",
+   "s": "12371"
   },
   {
    "t": "中管干部学习贯彻党的二十届五中全会精神研讨班 在京举办 蔡奇出席开班式并讲话",
@@ -521,12 +527,6 @@
    "s": "12371"
   },
   {
-   "t": "仲祖文:切实扛起持之以恒推进全面从严治党的政治责任",
-   "u": "https://www.12371.cn/2026/11/13/ARTI1794541081489233.shtml",
-   "d": "2026-11-13",
-   "s": "12371"
-  },
-  {
    "t": "增强党内法规制度执行力（学习贯彻党的二十届五中全会精神）",
    "u": "http://theory.people.com.cn/n1/2026/1214/c40531-40850699.html",
    "d": "2026-12-14",
@@ -577,6 +577,12 @@
   {
    "t": "人民论坛每日推荐（5篇）",
    "u": "http://theory.people.com.cn/n1/2026/1214/c40531-40850685.html",
+   "d": "2026-12-14",
+   "s": "theory"
+  },
+  {
+   "t": "聚焦依法治国与依规治党有机统一",
+   "u": "http://theory.people.com.cn/n1/2026/1214/c40531-40850905.html",
    "d": "2026-12-14",
    "s": "theory"
   },
@@ -761,12 +767,6 @@
    "s": "theory"
   },
   {
-   "t": "新质生产力赋能高质量发展路径探析",
-   "u": "http://theory.people.com.cn/n1/2026/1209/c40531-40848206.html",
-   "d": "2026-12-09",
-   "s": "theory"
-  },
-  {
    "t": "发挥巡视综合监督利剑作用",
    "u": "http://dangjian.people.com.cn/n1/2026/1214/c117092-40850626.html",
    "d": "2026-12-14",
@@ -793,6 +793,12 @@
   {
    "t": "健全干部担当作为激励和保护机制",
    "u": "http://dangjian.people.com.cn/n1/2026/1214/c117092-40850620.html",
+   "d": "2026-12-14",
+   "s": "dangjian"
+  },
+  {
+   "t": "支部建在造船一线",
+   "u": "http://dangjian.people.com.cn/n1/2026/1214/c117092-40850999.html",
    "d": "2026-12-14",
    "s": "dangjian"
   },
@@ -1001,12 +1007,6 @@
    "s": "dangjian"
   },
   {
-   "t": "聚焦使命任务，提供坚强保证",
-   "u": "http://dangjian.people.com.cn/n1/2026/1208/c117092-40847537.html",
-   "d": "2026-12-08",
-   "s": "dangjian"
-  },
-  {
    "t": "乐见“不问远近”的“牵手”（人民时评）",
    "u": "http://opinion.people.com.cn/n1/2026/1214/c461529-40850450.html",
    "d": "2026-12-14",
@@ -1087,6 +1087,18 @@
   {
    "t": "更好统筹发展和安全",
    "u": "http://opinion.people.com.cn/n1/2026/1214/c461529-40850423.html",
+   "d": "2026-12-14",
+   "s": "opinion"
+  },
+  {
+   "t": "壹时评：“Zhacai”出圈，让世界品出中国原味",
+   "u": "http://opinion.people.com.cn/n1/2026/1214/c223228-40850915.html",
+   "d": "2026-12-14",
+   "s": "opinion"
+  },
+  {
+   "t": "壹时评：从新质生产力理论读懂信心之锚",
+   "u": "http://opinion.people.com.cn/n1/2026/1214/c223228-40851031.html",
    "d": "2026-12-14",
    "s": "opinion"
   },
@@ -1231,18 +1243,6 @@
   {
    "t": "从两张报表到两张名片",
    "u": "http://opinion.people.com.cn/n1/2026/1210/c461529-40848600.html",
-   "d": "2026-12-10",
-   "s": "opinion"
-  },
-  {
-   "t": "风浪再大，以“和”为舟就能靠岸",
-   "u": "http://opinion.people.com.cn/n1/2026/1210/c461529-40848601.html",
-   "d": "2026-12-10",
-   "s": "opinion"
-  },
-  {
-   "t": "为“大金砖合作”高质量发展汇聚更多合力（和音）",
-   "u": "http://opinion.people.com.cn/n1/2026/1210/c461529-40848603.html",
    "d": "2026-12-10",
    "s": "opinion"
   }
