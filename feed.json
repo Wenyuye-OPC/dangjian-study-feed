@@ -1,8 +1,8 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-19T01:22:24.042Z",
- "checked": "2026-12-19T01:22:24.042Z",
+ "updated": "2026-12-19T10:06:20.682Z",
+ "checked": "2026-12-19T10:06:20.682Z",
  "sources": [
   {
    "id": "qstheory",
@@ -46,6 +46,54 @@
   }
  ],
  "items": [
+  {
+   "t": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+   "u": "https://www.qstheory.cn/20261219/861bd74e57054d0f8e5de288010aaa7a/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
+  {
+   "t": "为促进共同发展聚合力 为完善全球治理谋动力",
+   "u": "https://www.qstheory.cn/20261219/4c06ff0acec744188b2d94d927c98c56/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
+  {
+   "t": "持续筑牢发展基础，推动农业农村现代化",
+   "u": "https://www.qstheory.cn/20261219/1438be7cfe33435fb88b836b9bd8dc6e/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
+  {
+   "t": "继续把稳中美关系这艘大船的航向",
+   "u": "https://www.qstheory.cn/20261219/71075b5f47844cae81a04ee92d1f9e12/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国成功发射遥感五十号05星",
+   "u": "https://www.qstheory.cn/20261219/b434d97eb0504cbf8b6e50e24eb017db/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
+  {
+   "t": "第十二届国家治理高峰论坛在北京举行",
+   "u": "https://www.qstheory.cn/20261219/f3156e81b2f24dadbbec22728dccdc4d/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国首个科考船专用口岸启用",
+   "u": "https://www.qstheory.cn/20261219/8cd37c33ce8e4372a77ce639a1d52d5f/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
+  {
+   "t": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+   "u": "https://www.qstheory.cn/20261219/9c26249227c341bbb4787d607b7655ed/c.html",
+   "d": "2026-12-19",
+   "s": "qstheory"
+  },
   {
    "t": "习近平总书记关切事 | 沃野千里产业兴",
    "u": "https://www.qstheory.cn/20261218/9b651894198844c2ad29de005545a0bc/c.html",
@@ -235,54 +283,6 @@
   {
    "t": "习近平出席美国总统特朗普举行的晚宴",
    "u": "https://www.qstheory.cn/20261216/3579ebdf17ec4c8da9ab47b4dd4fa6d4/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平会见巴西总统卢拉",
-   "u": "https://www.qstheory.cn/20261216/927f0e62e1f9429f8039dce98e7eb812/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平同美国总统特朗普举行会晤",
-   "u": "https://www.qstheory.cn/20261216/2a8075ff7ee448f994e547dce1806911/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
-   "u": "https://www.qstheory.cn/20261216/4d9f9daba7c54f0b98e0b05a51956156/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）",
-   "u": "https://www.qstheory.cn/20261216/0d7d5de543e34cc6a08c317cd0f93535/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "“把思想政治工作贯穿教育教学全过程”",
-   "u": "https://www.qstheory.cn/20261216/fced35d714a649e48298312795e6df98/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "加快农业农村现代化 扎实推进乡村全面振兴",
-   "u": "https://www.qstheory.cn/20261216/d0e5b6ff354f4968afe966c1c188c001/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "为构建文化遗产大保护格局提供有力法律支撑",
-   "u": "https://www.qstheory.cn/20261216/59077900de5b4dc390be140e8440bc4c/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "立足百年变局推进高水平对外开放",
-   "u": "https://www.qstheory.cn/20261216/9af3464b5a4f4923b034ad19f721b160/c.html",
    "d": "2026-12-16",
    "s": "qstheory"
   },
