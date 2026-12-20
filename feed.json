@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-19T10:06:20.682Z",
- "checked": "2026-12-19T10:06:20.682Z",
+ "updated": "2026-12-20T10:12:05.635Z",
+ "checked": "2026-12-20T10:12:05.635Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 78,
+   "got": 79,
    "count": 40
   },
   {
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 36,
+   "got": 38,
    "count": 40
   },
   {
@@ -46,6 +46,72 @@
   }
  ],
  "items": [
+  {
+   "t": "习近平总书记重要指示激励广大干部群众锚定目标、实干兴农",
+   "u": "https://www.qstheory.cn/20261220/d6295b1989c7405fae72b9f4a19bdecd/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "大国元首外交，跨山越海再谱新篇",
+   "u": "https://www.qstheory.cn/20261220/de3a5df51d8f4d3194dfe1bf2a281be8/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "把准经济工作正确政治方向",
+   "u": "https://www.qstheory.cn/20261220/3be9b89f5c084e918b9105b6cb3f2909/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "不断推动农业农村现代化迈出坚实步伐",
+   "u": "https://www.qstheory.cn/20261220/84a6947ebbd642118d3884b10b306b72/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "跨越大洋，感受中美青春之约的暖流",
+   "u": "https://www.qstheory.cn/20261220/ec886e298f3e4f7298f9615f05eb2357/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "今年11月全社会用电量同比增长4.3%",
+   "u": "https://www.qstheory.cn/20261220/8f90163f488c4d8882b9443c386a4c82/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "成年居民健康生活方式行动指南发布",
+   "u": "https://www.qstheory.cn/20261220/eb3b5849238346dfb502a5e9b7f6fc99/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+   "u": "https://www.qstheory.cn/20261220/55b0f61a03224085af99305fdb3766a0/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "平陆运河经济带前11月新签约项目超700个",
+   "u": "https://www.qstheory.cn/20261220/dfa52457696b435590551e926c0e4796/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国自研第三代“雪豹”轮式车首次登陆南极",
+   "u": "https://www.qstheory.cn/20261220/ec3e5876a8024a3180c9c507b46d8ad7/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "澳门开通首条国产大飞机C919定期商业航线",
+   "u": "https://www.qstheory.cn/20261220/d71a180d3e2b4b12a1da53bf013e325c/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
   {
    "t": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
    "u": "https://www.qstheory.cn/20261219/861bd74e57054d0f8e5de288010aaa7a/c.html",
@@ -149,7 +215,7 @@
    "s": "qstheory"
   },
   {
-   "t": "会议传达学习了习近平重要指示，讨论了《中共中央、国务院关于持续筑牢农业农村发展基础扎实推进乡村全面振兴的意见（讨论稿）》",
+   "t": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
    "u": "https://www.qstheory.cn/20261218/de1cfa2fd5d84f99affb177b94859b43/c.html",
    "d": "2026-12-18",
    "s": "qstheory"
@@ -218,72 +284,6 @@
    "t": "《习近平谈治国理政》第五卷5种民族文字版出版发行",
    "u": "https://www.qstheory.cn/20261217/6eb50a26e0d04898a38e3695a4c035bb/c.html",
    "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "2030年我国基层医疗卫生服务网络将进一步健全",
-   "u": "https://www.qstheory.cn/20261217/9ac98a07793a4b18a9334260df5637de/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "为生育养育减负 多地打出政策“组合拳”",
-   "u": "https://www.qstheory.cn/20261217/f3b934b079474eafbc879108d6251eae/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "广深港高铁香港段直达内地站点本月新增至135个",
-   "u": "https://www.qstheory.cn/20261217/f7031b988ce0448c901cfe9408f7520e/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "前11个月我国职工医保费收入同比增长6.9%",
-   "u": "https://www.qstheory.cn/20261217/65a3fe4b25324dbc8ae194e790cfa03e/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国科研团队刷新超导转变温度纪录",
-   "u": "https://www.qstheory.cn/20261217/4887e7d443324d7f94ee1b2cbff00440/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "安理会举行联合国秘书长遴选第十一轮意向性投票",
-   "u": "https://www.qstheory.cn/20261217/6fec1251d56149f8977ab471b1dd17a3/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "管好每滴水 润活千年瓷",
-   "u": "https://www.qstheory.cn/20261217/6e02e257fee9472ba6a719dd19c84f85/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "从“铁公基”到“六张网”，我国基建逻辑正在改变",
-   "u": "https://www.qstheory.cn/20261217/363c736495cd42fc8a18fe0ca7f57b41/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "以更大力度稳定就业",
-   "u": "https://www.qstheory.cn/20261217/2fcf6d042e4b4d66bc6ad960ffe54e84/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平继续出席二十国集团领导人第二十一次峰会",
-   "u": "https://www.qstheory.cn/20261216/dd7ac3e682be4c11a98b463d31353ae3/c.html",
-   "d": "2026-12-16",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平出席美国总统特朗普举行的晚宴",
-   "u": "https://www.qstheory.cn/20261216/3579ebdf17ec4c8da9ab47b4dd4fa6d4/c.html",
-   "d": "2026-12-16",
    "s": "qstheory"
   },
   {
@@ -527,6 +527,30 @@
    "s": "12371"
   },
   {
+   "t": "以高水平自主开放开辟合作共赢新局",
+   "u": "http://theory.people.com.cn/n1/2026/1220/c40531-40854471.html",
+   "d": "2026-12-20",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1220/c40531-40854459.html",
+   "d": "2026-12-20",
+   "s": "theory"
+  },
+  {
+   "t": "在实践中总结经验把握规律",
+   "u": "http://theory.people.com.cn/n1/2026/1219/c40531-40854272.html",
+   "d": "2026-12-19",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1219/c40531-40854294.html",
+   "d": "2026-12-19",
+   "s": "theory"
+  },
+  {
    "t": "对中国经济发展的信心从何而来（经济形势理性看）",
    "u": "http://theory.people.com.cn/n1/2026/1218/c40531-40853751.html",
    "d": "2026-12-18",
@@ -740,30 +764,6 @@
    "t": "注重发挥科技保险保障科技创新的作用",
    "u": "http://theory.people.com.cn/n1/2026/1215/c40531-40851504.html",
    "d": "2026-12-15",
-   "s": "theory"
-  },
-  {
-   "t": "增强党内法规制度执行力（学习贯彻党的…",
-   "u": "http://theory.people.com.cn/n1/2026/1214/c40531-40850699.html",
-   "d": "2026-12-14",
-   "s": "theory"
-  },
-  {
-   "t": "传承中华优秀传统文化 构建中国国际关系学自主知识体系（加快构建中国哲学社会科学自主知识体系）",
-   "u": "http://theory.people.com.cn/n1/2026/1214/c40531-40850698.html",
-   "d": "2026-12-14",
-   "s": "theory"
-  },
-  {
-   "t": "以文明交流互鉴推动人工智能全球治理（论点撷萃）",
-   "u": "http://theory.people.com.cn/n1/2026/1214/c40531-40850697.html",
-   "d": "2026-12-14",
-   "s": "theory"
-  },
-  {
-   "t": "夯实崇廉拒腐思想根基",
-   "u": "http://theory.people.com.cn/n1/2026/1214/c40531-40850798.html",
-   "d": "2026-12-14",
    "s": "theory"
   },
   {
