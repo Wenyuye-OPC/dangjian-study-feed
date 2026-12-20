@@ -1,8 +1,8 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-20T10:12:05.635Z",
- "checked": "2026-12-20T10:12:05.635Z",
+ "updated": "2026-12-20T15:42:22.880Z",
+ "checked": "2026-12-20T15:42:22.880Z",
  "sources": [
   {
    "id": "qstheory",
@@ -109,6 +109,12 @@
   {
    "t": "澳门开通首条国产大飞机C919定期商业航线",
    "u": "https://www.qstheory.cn/20261220/d71a180d3e2b4b12a1da53bf013e325c/c.html",
+   "d": "2026-12-20",
+   "s": "qstheory"
+  },
+  {
+   "t": "日本新版“安保三文件”意味着什么",
+   "u": "https://www.qstheory.cn/20261220/40bd35afe5cb4bafb1f56a9ac4debc78/c.html",
    "d": "2026-12-20",
    "s": "qstheory"
   },
@@ -277,12 +283,6 @@
   {
    "t": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
    "u": "https://www.qstheory.cn/20261217/960961841ff44527b00fe9440f791f06/c.html",
-   "d": "2026-12-17",
-   "s": "qstheory"
-  },
-  {
-   "t": "《习近平谈治国理政》第五卷5种民族文字版出版发行",
-   "u": "https://www.qstheory.cn/20261217/6eb50a26e0d04898a38e3695a4c035bb/c.html",
    "d": "2026-12-17",
    "s": "qstheory"
   },
