@@ -1,8 +1,8 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-23T02:29:01.852Z",
- "checked": "2026-12-23T02:29:01.852Z",
+ "updated": "2026-12-23T11:33:40.656Z",
+ "checked": "2026-12-23T11:33:40.656Z",
  "sources": [
   {
    "id": "qstheory",
@@ -17,7 +17,7 @@
    "name": "共产党员网",
    "home": "https://www.12371.cn/",
    "ok": true,
-   "got": 14,
+   "got": 13,
    "count": 40
   },
   {
@@ -73,6 +73,78 @@
   {
    "t": "如何把握建设现代化产业体系的基本要求",
    "u": "https://www.qstheory.cn/20261223/747884ffc6d74e339bce73b14ea5e133/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平：强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为",
+   "u": "https://www.qstheory.cn/20261223/8b8a2e1ee68a42d29eb0cba315f7afd6/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "完善民企参与国家重大项目建设长效机制 相关方案发布",
+   "u": "https://www.qstheory.cn/20261223/28a3b81d25ce4a5eb9b5cce1ca31c6ed/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "央企资产总额首超百万亿元",
+   "u": "https://www.qstheory.cn/20261223/b73433babdd146d7ac16227ce2cce580/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "工业和信息化部：强化电子信息产业重点领域标准供给",
+   "u": "https://www.qstheory.cn/20261223/a62833d2b1c6424e99c204d514086536/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国将加快推进新一代通信网建设",
+   "u": "https://www.qstheory.cn/20261223/a9fcd17fc5db4f9187acbc6ea386a95b/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国电动汽车充电基础设施总数超2600万个",
+   "u": "https://www.qstheory.cn/20261223/0175c675644a48c9a7aee24db9091f31/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "中国致公党十六届五中全会在京开幕",
+   "u": "https://www.qstheory.cn/20261223/fc3fe498c5f04dc084b020bd89997e1b/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "持续做大做强先进制造业需要处理好四对关系",
+   "u": "https://www.qstheory.cn/20261223/9f6ca9430c8d4f0eadf07e9ca1fa06ff/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "为什么要坚持和加强党对国有企业的领导",
+   "u": "https://www.qstheory.cn/20261223/c3f68a6090b74e4192391555ba0a3991/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国产业基础能力面临哪些现实挑战",
+   "u": "https://www.qstheory.cn/20261223/30532ed64b47437e98ad4435d294a811/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "破除潜规则为什么重要？",
+   "u": "https://www.qstheory.cn/20261223/e45e3fb1dd034a5ca3fbf6b1f4c990c2/c.html",
+   "d": "2026-12-23",
+   "s": "qstheory"
+  },
+  {
+   "t": "建设现代化产业体系，有何战略考量？",
+   "u": "https://www.qstheory.cn/20261223/171b71e1646643cd9c7f86ca98e569a4/c.html",
    "d": "2026-12-23",
    "s": "qstheory"
   },
@@ -215,76 +287,10 @@
    "s": "qstheory"
   },
   {
-   "t": "习近平总书记重要指示激励广大干部群众锚定目标、实干兴农",
-   "u": "https://www.qstheory.cn/20261220/d6295b1989c7405fae72b9f4a19bdecd/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "大国元首外交，跨山越海再谱新篇",
-   "u": "https://www.qstheory.cn/20261220/de3a5df51d8f4d3194dfe1bf2a281be8/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "把准经济工作正确政治方向",
-   "u": "https://www.qstheory.cn/20261220/3be9b89f5c084e918b9105b6cb3f2909/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "不断推动农业农村现代化迈出坚实步伐",
-   "u": "https://www.qstheory.cn/20261220/84a6947ebbd642118d3884b10b306b72/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "跨越大洋，感受中美青春之约的暖流",
-   "u": "https://www.qstheory.cn/20261220/ec886e298f3e4f7298f9615f05eb2357/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "今年11月全社会用电量同比增长4.3%",
-   "u": "https://www.qstheory.cn/20261220/8f90163f488c4d8882b9443c386a4c82/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "成年居民健康生活方式行动指南发布",
-   "u": "https://www.qstheory.cn/20261220/eb3b5849238346dfb502a5e9b7f6fc99/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-   "u": "https://www.qstheory.cn/20261220/55b0f61a03224085af99305fdb3766a0/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "平陆运河经济带前11月新签约项目超700个",
-   "u": "https://www.qstheory.cn/20261220/dfa52457696b435590551e926c0e4796/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国自研第三代“雪豹”轮式车首次登陆南极",
-   "u": "https://www.qstheory.cn/20261220/ec3e5876a8024a3180c9c507b46d8ad7/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "澳门开通首条国产大飞机C919定期商业航线",
-   "u": "https://www.qstheory.cn/20261220/d71a180d3e2b4b12a1da53bf013e325c/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
-  },
-  {
-   "t": "日本新版“安保三文件”意味着什么",
-   "u": "https://www.qstheory.cn/20261220/40bd35afe5cb4bafb1f56a9ac4debc78/c.html",
-   "d": "2026-12-20",
-   "s": "qstheory"
+   "t": "习近平对全国老干部工作作出重要指示",
+   "u": "https://www.12371.cn/2026/12/23/ARTI1798003633403372.shtml",
+   "d": "2026-12-23",
+   "s": "12371"
   },
   {
    "t": "融入新家园 有了新营生",
@@ -517,12 +523,6 @@
   {
    "t": "习近平对法治宣传教育工作作出重要指示",
    "u": "https://www.12371.cn/2026/11/30/ARTI1796032053420595.shtml",
-   "d": "2026-11-30",
-   "s": "12371"
-  },
-  {
-   "t": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
-   "u": "https://www.12371.cn/2026/11/30/ARTI1796023280741637.shtml",
    "d": "2026-11-30",
    "s": "12371"
   },
@@ -791,6 +791,12 @@
    "s": "dangjian"
   },
   {
+   "t": "聚了人心，强了担当",
+   "u": "http://dangjian.people.com.cn/n1/2026/1223/c117092-40856606.html",
+   "d": "2026-12-23",
+   "s": "dangjian"
+  },
+  {
    "t": "按照党章对干部的要求提升自己",
    "u": "http://dangjian.people.com.cn/n1/2026/1222/c117092-40855611.html",
    "d": "2026-12-22",
@@ -883,6 +889,12 @@
   {
    "t": "山东烟台建强乡镇党校矩阵：一镇一特色 阵地往下沉",
    "u": "http://dangjian.people.com.cn/n1/2026/1221/c117092-40855103.html",
+   "d": "2026-12-21",
+   "s": "dangjian"
+  },
+  {
+   "t": "​陕西省洛川县：“双报到、双备案、双…",
+   "u": "http://dangjian.people.com.cn/n1/2026/1221/c117092-40855187.html",
    "d": "2026-12-21",
    "s": "dangjian"
   },
@@ -995,18 +1007,6 @@
    "s": "dangjian"
   },
   {
-   "t": "在应对考验中锤炼党性",
-   "u": "http://dangjian.people.com.cn/n1/2026/1216/c117092-40852316.html",
-   "d": "2026-12-16",
-   "s": "dangjian"
-  },
-  {
-   "t": "从中华优秀传统文化中汲取养分涵养党性",
-   "u": "http://dangjian.people.com.cn/n1/2026/1216/c117092-40852292.html",
-   "d": "2026-12-16",
-   "s": "dangjian"
-  },
-  {
    "t": "人民锐评：别被年龄焦虑翻炒夺走注意力",
    "u": "http://opinion.people.com.cn/n1/2026/1223/c436867-40856395.html",
    "d": "2026-12-23",
@@ -1057,6 +1057,12 @@
   {
    "t": "助农直销“纾困”更需“解困”（民生观）",
    "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856049.html",
+   "d": "2026-12-23",
+   "s": "opinion"
+  },
+  {
+   "t": "壹时评：家政业“员工制”如何行稳致远？",
+   "u": "http://opinion.people.com.cn/n1/2026/1223/c223228-40856505.html",
    "d": "2026-12-23",
    "s": "opinion"
   },
@@ -1237,12 +1243,6 @@
   {
    "t": "从航展“首秀”触摸创新脉动（人民锐评）",
    "u": "http://opinion.people.com.cn/n1/2026/1218/c461529-40853454.html",
-   "d": "2026-12-18",
-   "s": "opinion"
-  },
-  {
-   "t": "环球时报社评：当红旗专车驶入世界舞台中央",
-   "u": "http://opinion.people.com.cn/n1/2026/1218/c462004-40853613.html",
    "d": "2026-12-18",
    "s": "opinion"
   }
