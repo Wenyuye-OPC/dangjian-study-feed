@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-25T11:36:16.154Z",
- "checked": "2026-12-25T11:36:16.154Z",
+ "updated": "2026-12-26T02:22:42.114Z",
+ "checked": "2026-12-26T02:22:42.114Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 79,
+   "got": 78,
    "count": 40
   },
   {
@@ -41,11 +41,71 @@
    "name": "人民网·观点",
    "home": "http://opinion.people.com.cn/",
    "ok": true,
-   "got": 53,
+   "got": 55,
    "count": 40
   }
  ],
  "items": [
+  {
+   "t": "习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响",
+   "u": "https://www.qstheory.cn/20261226/feec880053874f4f828f1fa7af8c5345/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "坚持统筹近中远 一体贯通谋发展——学习领会中央经济工作会议精神述评之六",
+   "u": "https://www.qstheory.cn/20261226/fb883db429634a21be87a98eb00ae9b4/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "推动经济持续向新向优向好发展",
+   "u": "https://www.qstheory.cn/20261226/190c1147dea54e8099d58be2c971c055/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "财政政策如何更加积极有效",
+   "u": "https://www.qstheory.cn/20261226/ad54842e38794e06a47851a67572cef6/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "中国人民银行：推动货币政策操作框架改革完善",
+   "u": "https://www.qstheory.cn/20261226/ba0a1cf81e3b425d85a38a67c5bdd9dc/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "多用途预付卡新规明年6月1日起施行",
+   "u": "https://www.qstheory.cn/20261226/6ee543df10fa41579574e7a997b7d50a/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "事关县城黑臭水体治理，多部门将开展联合攻坚",
+   "u": "https://www.qstheory.cn/20261226/ca836f343c8a4727a1da1cbef57e6290/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "年终购物车，有啥新变化？",
+   "u": "https://www.qstheory.cn/20261226/e3e94f64e45b4b3589255dade4259c92/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "报告显示：中国持续保持全球第一制造大国地位",
+   "u": "https://www.qstheory.cn/20261226/704e75d7a15d4e4dbb1647b711d01e0d/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
+  {
+   "t": "建设现代化产业体系为什么要因地制宜",
+   "u": "https://www.qstheory.cn/20261226/97cc63d0d2094275ada56a9eb87cd9a0/c.html",
+   "d": "2026-12-26",
+   "s": "qstheory"
+  },
   {
    "t": "辛识平：城映山河，读懂自信昂扬的中国",
    "u": "https://www.qstheory.cn/20261225/edac760b03834204b1db79c5e7889b16/c.html",
@@ -143,6 +203,18 @@
    "s": "qstheory"
   },
   {
+   "t": "热观察：芯片管制换不来技术优势",
+   "u": "https://www.qstheory.cn/20261225/55e8b56e9dac4118afbe6cd24e0ecfb3/c.html",
+   "d": "2026-12-25",
+   "s": "qstheory"
+  },
+  {
+   "t": "让文艺与时代同行、与人民同心",
+   "u": "https://www.qstheory.cn/20261225/c4faff74545c433b9487b44e3e9d384f/c.html",
+   "d": "2026-12-25",
+   "s": "qstheory"
+  },
+  {
    "t": "全面从严治党的长远之策、根本之策",
    "u": "https://www.qstheory.cn/20261224/fdf5c735717743f4897e064dd9302e5e/c.html",
    "d": "2026-12-24",
@@ -215,78 +287,6 @@
    "s": "qstheory"
   },
   {
-   "t": "消费税征收环节后移意味着什么",
-   "u": "https://www.qstheory.cn/20261224/3ea60376ea024dc396e0311bcf59c18f/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平主席重要讲话凝聚香港各界奋进力量",
-   "u": "https://www.qstheory.cn/20261223/a7f0fcd62f534d20b9e77f1232df7c25/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平主席重要讲话为澳门发展指明方向",
-   "u": "https://www.qstheory.cn/20261223/5fd9989c9fc8404ba6df87289f087182/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "中国经济关键词：创新驱动、绿色转型",
-   "u": "https://www.qstheory.cn/20261223/25bd16b8a47349548e116d59962a5217/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "以强大的健康管理能力夯实健康中国根基",
-   "u": "https://www.qstheory.cn/20261223/f7f6a55c6d9444e9a082ec97675a1bd3/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "如何把握建设现代化产业体系的基本要求",
-   "u": "https://www.qstheory.cn/20261223/747884ffc6d74e339bce73b14ea5e133/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平对全国老干部工作作出重要指示",
-   "u": "https://www.qstheory.cn/20261223/8b8a2e1ee68a42d29eb0cba315f7afd6/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "完善民企参与国家重大项目建设长效机制 相关方案发布",
-   "u": "https://www.qstheory.cn/20261223/28a3b81d25ce4a5eb9b5cce1ca31c6ed/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "央企资产总额首超百万亿元",
-   "u": "https://www.qstheory.cn/20261223/b73433babdd146d7ac16227ce2cce580/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "工业和信息化部：强化电子信息产业重点领域标准供给",
-   "u": "https://www.qstheory.cn/20261223/a62833d2b1c6424e99c204d514086536/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国将加快推进新一代通信网建设",
-   "u": "https://www.qstheory.cn/20261223/a9fcd17fc5db4f9187acbc6ea386a95b/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国电动汽车充电基础设施总数超2600万个",
-   "u": "https://www.qstheory.cn/20261223/0175c675644a48c9a7aee24db9091f31/c.html",
-   "d": "2026-12-23",
-   "s": "qstheory"
-  },
-  {
    "t": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
    "u": "https://www.12371.cn/2026/12/25/ARTI1798196561398132.shtml",
    "d": "2026-12-25",
@@ -295,6 +295,12 @@
   {
    "t": "全国老干部局长会议对二〇二七年工作作出部署安排",
    "u": "https://www.12371.cn/2026/12/25/ARTI1798163773680171.shtml",
+   "d": "2026-12-25",
+   "s": "12371"
+  },
+  {
+   "t": "中共中央组织部下发通知要求在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动",
+   "u": "https://www.12371.cn/2026/12/25/ARTI1798198272448180.shtml",
    "d": "2026-12-25",
    "s": "12371"
   },
@@ -518,12 +524,6 @@
    "t": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
    "u": "https://www.12371.cn/2026/12/07/ARTI1796625869152562.shtml",
    "d": "2026-12-07",
-   "s": "12371"
-  },
-  {
-   "t": "《二十大以来重要文献选编》中册主要篇目介绍",
-   "u": "https://www.12371.cn/2026/12/03/ARTI1796297431734774.shtml",
-   "d": "2026-12-03",
    "s": "12371"
   },
   {
@@ -1007,6 +1007,18 @@
    "s": "dangjian"
   },
   {
+   "t": "人民锐评：“假证提额”不是小聪明而是违法",
+   "u": "http://opinion.people.com.cn/n1/2026/1226/c436867-40858357.html",
+   "d": "2026-12-26",
+   "s": "opinion"
+  },
+  {
+   "t": "人民锐评：曝光售卖论文案例，处罚之后还应追问",
+   "u": "http://opinion.people.com.cn/n1/2026/1226/c436867-40858321.html",
+   "d": "2026-12-26",
+   "s": "opinion"
+  },
+  {
    "t": "人民锐评：殷玉珍：我和沙之间算是扯平了",
    "u": "http://opinion.people.com.cn/n1/2026/1225/c436867-40857857.html",
    "d": "2026-12-25",
@@ -1037,13 +1049,13 @@
    "s": "opinion"
   },
   {
-   "t": "罚前普法，更有力量（纵横）",
+   "t": "罚前普法，更有力量",
    "u": "http://opinion.people.com.cn/n1/2026/1225/c461529-40857494.html",
    "d": "2026-12-25",
    "s": "opinion"
   },
   {
-   "t": "旧物迎新生，两难变两全（暖闻热评）",
+   "t": "旧物迎新生，两难变两全",
    "u": "http://opinion.people.com.cn/n1/2026/1225/c461529-40857493.html",
    "d": "2026-12-25",
    "s": "opinion"
@@ -1231,18 +1243,6 @@
   {
    "t": "人民锐评：在“领导留言板”，看见你的诉求",
    "u": "http://opinion.people.com.cn/n1/2026/1222/c436867-40855628.html",
-   "d": "2026-12-22",
-   "s": "opinion"
-  },
-  {
-   "t": "以高质量党建引领和保障高水平保护",
-   "u": "http://opinion.people.com.cn/n1/2026/1222/c461530-40855284.html",
-   "d": "2026-12-22",
-   "s": "opinion"
-  },
-  {
-   "t": "人民锐评：AI短剧培训，别拿“暴富神话”忽悠人",
-   "u": "http://opinion.people.com.cn/n1/2026/1222/c436867-40855389.html",
    "d": "2026-12-22",
    "s": "opinion"
   }
