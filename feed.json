@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-27T01:37:14.548Z",
- "checked": "2026-12-27T01:37:14.548Z",
+ "updated": "2026-12-27T11:12:36.636Z",
+ "checked": "2026-12-27T11:12:36.636Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 78,
+   "got": 81,
    "count": 40
   },
   {
@@ -46,6 +46,84 @@
   }
  ],
  "items": [
+  {
+   "t": "习近平主席促进中外人民友好事业谱新篇",
+   "u": "https://www.qstheory.cn/20261227/48430617794c46a0afd74b3503c6fbee/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "相向而行 为世界能源格局注入稳定力量",
+   "u": "https://www.qstheory.cn/20261227/99825489a08d4216865be4f4e632d001/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "破除卡点堵点，变潜力为势能",
+   "u": "https://www.qstheory.cn/20261227/c982372d07024889a4ed1805e00088d8/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "护佑安宁，做世界和平的建设者",
+   "u": "https://www.qstheory.cn/20261227/bb00695297d543a2ac07b0f333fee0eb/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "新时代推进城乡融合发展的理论创新",
+   "u": "https://www.qstheory.cn/20261227/0cb6a2ec8cef4238bd11f1c31c66ebc9/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动",
+   "u": "https://www.qstheory.cn/20261227/39df98d3c9a64d60bd6599ec0d8cb6be/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "做好元旦春节期间正风肃纪工作 中纪委印发通知",
+   "u": "https://www.qstheory.cn/20261227/05a4cbb92e3f4701ac88d8472b0a8f89/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "工业和信息化部：明年全力保持工业经济平稳增长",
+   "u": "https://www.qstheory.cn/20261227/807649adfd0244b19cf69a408c39ea45/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "到2030年工伤保险参保人数力争达3.45亿人",
+   "u": "https://www.qstheory.cn/20261227/1537938b3aae44c5a76d2db1a69ba6c1/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "到2030年全国居民健康素养水平力争提升到40%",
+   "u": "https://www.qstheory.cn/20261227/0d41ac815c074f34923a4241636cf9fb/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "我国现存最早的帛书回归祖国",
+   "u": "https://www.qstheory.cn/20261227/5ba70a63ec374c149d3021e888b2a189/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "交通运输部台湾岛以东海域海上交通专项执法圆满结束",
+   "u": "https://www.qstheory.cn/20261227/fddd3715ebf445978d935aa326a19716/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
+  {
+   "t": "增强文艺创新创造活力",
+   "u": "https://www.qstheory.cn/20261227/56ab1a51229c47019600b8218442cd52/c.html",
+   "d": "2026-12-27",
+   "s": "qstheory"
+  },
   {
    "t": "习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响",
    "u": "https://www.qstheory.cn/20261226/feec880053874f4f828f1fa7af8c5345/c.html",
@@ -167,7 +245,7 @@
    "s": "qstheory"
   },
   {
-   "t": "中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话",
+   "t": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
    "u": "https://www.qstheory.cn/20261225/8ac2b54246d74b6381a6301b91740c0d/c.html",
    "d": "2026-12-25",
    "s": "qstheory"
@@ -206,84 +284,6 @@
    "t": "如何准确把握我国先进制造业的国际分工地位",
    "u": "https://www.qstheory.cn/20261225/f305276bbd314b008821e03450cdcf1f/c.html",
    "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "热观察：芯片管制换不来技术优势",
-   "u": "https://www.qstheory.cn/20261225/55e8b56e9dac4118afbe6cd24e0ecfb3/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "让文艺与时代同行、与人民同心",
-   "u": "https://www.qstheory.cn/20261225/c4faff74545c433b9487b44e3e9d384f/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "全面从严治党的长远之策、根本之策",
-   "u": "https://www.qstheory.cn/20261224/fdf5c735717743f4897e064dd9302e5e/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "走好新时代党的群众路线",
-   "u": "https://www.qstheory.cn/20261224/46dd4fa1d37548bfa5b77b77db1172ad/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "用中华优秀传统文化涵养党性",
-   "u": "https://www.qstheory.cn/20261224/45dc16eab6324f9cb0576f06054dcf59/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "这一年，世界这样读懂中国式现代化",
-   "u": "https://www.qstheory.cn/20261224/06ddb1ff6d1a46e5945b758f3f65a711/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "怎么理解现代化产业体系要以实体经济为支撑",
-   "u": "https://www.qstheory.cn/20261224/e99e3dc374474ccb93cd07be03e69c06/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "航天员和有关航天领域专家代表与中外记者见面交流",
-   "u": "https://www.qstheory.cn/20261224/91251159e9f94ee393c919ceab0112d7/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "国家发展改革委向民营企业公开推介46个投资项目",
-   "u": "https://www.qstheory.cn/20261224/ac2d44f667f2490fab829f7f42a5f6dd/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "11.34亿人“在线” 互联网发展呈现新图景",
-   "u": "https://www.qstheory.cn/20261224/3be70b7be97a4413b5b6ff569964f23a/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "联合国大会任命联合国副秘书长波拉德为代理秘书长",
-   "u": "https://www.qstheory.cn/20261224/6dbd81eb027f4b658a03065710b217dc/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "乌拉圭将于2027年1月1日起对中国公民免签",
-   "u": "https://www.qstheory.cn/20261224/5176232a0e2b4c7a9bd8d36b706f0cab/c.html",
-   "d": "2026-12-24",
-   "s": "qstheory"
-  },
-  {
-   "t": "深刻把握建设现代化产业体系的丰富内涵和实践要求",
-   "u": "https://www.qstheory.cn/20261224/c42479035b454615b800827717a6c153/c.html",
-   "d": "2026-12-24",
    "s": "qstheory"
   },
   {
