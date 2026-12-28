@@ -1,8 +1,8 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-28T02:12:24.439Z",
- "checked": "2026-12-28T02:12:24.439Z",
+ "updated": "2026-12-28T13:15:36.933Z",
+ "checked": "2026-12-28T13:15:36.933Z",
  "sources": [
   {
    "id": "qstheory",
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 39,
+   "got": 36,
    "count": 40
   },
   {
@@ -73,6 +73,72 @@
   {
    "t": "什么是中国特色的社会帮扶？",
    "u": "https://www.qstheory.cn/20261228/86ba5fbf821447fcb63358d24ca846e4/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "中央军委表彰全军装备保障先进单位和先进个人",
+   "u": "https://www.qstheory.cn/20261228/b377670c1d884d7dbe13dfb6c749d278/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+   "u": "https://www.qstheory.cn/20261228/ec35f9e6f7004ef2bc0da78abdb6a163/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "聚焦商标注册与保护 最高法发布第50批指导性案例",
+   "u": "https://www.qstheory.cn/20261228/a6ec525b444848f6a29281392076562f/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "深圳口岸年内出入境人员首次突破3亿人次",
+   "u": "https://www.qstheory.cn/20261228/c25e53f15314481eab2c1d0bb0508ccf/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
+   "u": "https://www.qstheory.cn/20261228/e943adfb54be4c8f898a4249ded70d90/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "哪些职业资格证书可享个税专项附加扣除",
+   "u": "https://www.qstheory.cn/20261228/8252edeaf32940c4983c0b8b8fa952a5/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "以艺通心、美美与共",
+   "u": "https://www.qstheory.cn/20261228/2caa3c82a1b543d699ebd0cea3b85849/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "当前中东正经历大动荡大调整大分化",
+   "u": "https://www.qstheory.cn/20261228/e4d51f359c77430088ba3e3c091ee236/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "中国特色的社会帮扶为什么行？",
+   "u": "https://www.qstheory.cn/20261228/571cbeee980446c7920cd880a93b52c2/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "优秀文艺作品离不开优秀传统文化的丰厚滋养",
+   "u": "https://www.qstheory.cn/20261228/bd7259abc48848329a08e6324d27384e/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "牢固树立马克思主义文艺观",
+   "u": "https://www.qstheory.cn/20261228/d1845fc7c210401aa8e5808a02161d94/c.html",
    "d": "2026-12-28",
    "s": "qstheory"
   },
@@ -218,72 +284,6 @@
    "t": "深入生活、精耕细作，推出更多精品力作",
    "u": "https://www.qstheory.cn/20261226/55f45d00c4f7455792041456ef4f1cbd/c.html",
    "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "辛识平：城映山河，读懂自信昂扬的中国",
-   "u": "https://www.qstheory.cn/20261225/edac760b03834204b1db79c5e7889b16/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "中办国办：做好2027年元旦春节期间有关工作",
-   "u": "https://www.qstheory.cn/20261225/0b8e990eb9bd40d89cf7cc260e90923c/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "学好用好《习近平文化文选》 扎实推进文化强国建设",
-   "u": "https://www.qstheory.cn/20261225/c4738eea54de43d3b23cde08df688043/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "不断深化习近平强军思想学习宣传教育",
-   "u": "https://www.qstheory.cn/20261225/da6641d7071249a9a79b651577fc422e/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "建设现代化产业体系为何传统产业不能丢",
-   "u": "https://www.qstheory.cn/20261225/13c81b3f8072440aad42c8d8c038d31a/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国建设现代化产业体系有哪些基础和优势？",
-   "u": "https://www.qstheory.cn/20261225/f4797e46d0a142aea0d820073d723a25/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "新时代我国先进制造业的主攻方向是什么",
-   "u": "https://www.qstheory.cn/20261225/3deaaab8ebf548ebb7553551cdd56709/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "坚持和加强党对国有企业的领导有哪些重点任务",
-   "u": "https://www.qstheory.cn/20261225/f78950c05cae45c7a34f532bc616d0c3/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "加快推动产业基础向更高能级跃升",
-   "u": "https://www.qstheory.cn/20261225/4c7bb94eeff04928af26e69457b601d7/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
-   "u": "https://www.qstheory.cn/20261225/8ac2b54246d74b6381a6301b91740c0d/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "医保目录“上新” 这些药纳入报销范围",
-   "u": "https://www.qstheory.cn/20261225/e73495a921244fcb99b5994cb442e3b7/c.html",
-   "d": "2026-12-25",
    "s": "qstheory"
   },
   {
@@ -587,6 +587,12 @@
    "s": "theory"
   },
   {
+   "t": "强化“三种意识”锻造党性推进全面从严治党",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40859223.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
    "t": "加强党性分析 不断提纯党性",
    "u": "http://theory.people.com.cn/n1/2026/1227/c40531-40858522.html",
    "d": "2026-12-27",
@@ -758,12 +764,6 @@
    "t": "人民论坛每日推荐（5篇）",
    "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857116.html",
    "d": "2026-12-24",
-   "s": "theory"
-  },
-  {
-   "t": "中国经济关键词：创新驱动、绿色转型（…",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856302.html",
-   "d": "2026-12-23",
    "s": "theory"
   },
   {
