@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-27T11:12:36.636Z",
- "checked": "2026-12-27T11:12:36.636Z",
+ "updated": "2026-12-28T02:12:24.439Z",
+ "checked": "2026-12-28T02:12:24.439Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 81,
+   "got": 80,
    "count": 40
   },
   {
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 40,
+   "got": 39,
    "count": 40
   },
   {
@@ -33,7 +33,7 @@
    "name": "人民网·党建",
    "home": "http://dangjian.people.com.cn/",
    "ok": true,
-   "got": 43,
+   "got": 42,
    "count": 40
   },
   {
@@ -41,11 +41,41 @@
    "name": "人民网·观点",
    "home": "http://opinion.people.com.cn/",
    "ok": true,
-   "got": 53,
+   "got": 55,
    "count": 40
   }
  ],
  "items": [
+  {
+   "t": "总书记的2026，一瞬一帧的印记",
+   "u": "https://www.qstheory.cn/20261228/bc56e662f33548b3bfd59abd4a8ce827/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "引领创新 为世界经济开辟更广阔发展空间",
+   "u": "https://www.qstheory.cn/20261228/9e76121ee0984be5b3427c17cf822b63/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "“促进民营经济健康发展、高质量发展”",
+   "u": "https://www.qstheory.cn/20261228/ed5926a7149a4aabbd43fad9a03664f7/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "把加强党性修养作为终身课题",
+   "u": "https://www.qstheory.cn/20261228/833c1a880d764be7ba60d84899e6c996/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
+  {
+   "t": "什么是中国特色的社会帮扶？",
+   "u": "https://www.qstheory.cn/20261228/86ba5fbf821447fcb63358d24ca846e4/c.html",
+   "d": "2026-12-28",
+   "s": "qstheory"
+  },
   {
    "t": "习近平主席促进中外人民友好事业谱新篇",
    "u": "https://www.qstheory.cn/20261227/48430617794c46a0afd74b3503c6fbee/c.html",
@@ -253,36 +283,6 @@
   {
    "t": "医保目录“上新” 这些药纳入报销范围",
    "u": "https://www.qstheory.cn/20261225/e73495a921244fcb99b5994cb442e3b7/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "进一步优化民营经济发展环境 多部门作出部署",
-   "u": "https://www.qstheory.cn/20261225/1f430941b8db4259a2efeb15f8ab1561/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "商务部：明年将进一步优化消费品以旧换新实施机",
-   "u": "https://www.qstheory.cn/20261225/37455ac892ba44a5b24fddad1f15be09/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务 任务标识向社会公开征集",
-   "u": "https://www.qstheory.cn/20261225/da86c53290c74143b41adb1a355e0702/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "新闻分析：本轮寒潮为何降温幅度更大",
-   "u": "https://www.qstheory.cn/20261225/794c4b87372e4f03873b6b3bfe22e37e/c.html",
-   "d": "2026-12-25",
-   "s": "qstheory"
-  },
-  {
-   "t": "如何准确把握我国先进制造业的国际分工地位",
-   "u": "https://www.qstheory.cn/20261225/f305276bbd314b008821e03450cdcf1f/c.html",
    "d": "2026-12-25",
    "s": "qstheory"
   },
@@ -527,13 +527,73 @@
    "s": "12371"
   },
   {
+   "t": "促进全球增长的中国主张（深入学习贯彻习近平新时代中国特色社会主义思想）",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858923.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "把加强党性修养作为终身课题（思想纵横）",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858921.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "促进数据安全治理从应对型向预防型转变（专题深思）",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858920.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "党的创新理论传播如何做到深入浅出",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858916.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "要敢于在化解矛盾中担当作为",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858846.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "强化宏观政策取向一致性评估的约束力",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858914.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "深化改革提升要素资源配置效率",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858860.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "硬投资软建设服务“一老一小”",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858858.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "彰显中国魄力与智慧的全球治理倡议",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858853.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
+   "t": "推进马克思主义中国化时代化的根本途径是“两个结合”",
+   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858915.html",
+   "d": "2026-12-28",
+   "s": "theory"
+  },
+  {
    "t": "加强党性分析 不断提纯党性",
    "u": "http://theory.people.com.cn/n1/2026/1227/c40531-40858522.html",
    "d": "2026-12-27",
    "s": "theory"
   },
   {
-   "t": "习近平总书记指出，“法治是最好的营商环境”。社会主义市场经济本质上是法治经济。法治既是市场经济的内在要求，也是其良性运行的重要保障。",
+   "t": "从红色历史汲取优化营商环境经验智慧",
    "u": "http://theory.people.com.cn/n1/2026/1227/c40531-40858520.html",
    "d": "2026-12-27",
    "s": "theory"
@@ -541,6 +601,12 @@
   {
    "t": "新时代推进城乡融合发展的理论创新",
    "u": "http://theory.people.com.cn/n1/2026/1227/c40531-40858518.html",
+   "d": "2026-12-27",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1227/c40531-40858562.html",
    "d": "2026-12-27",
    "s": "theory"
   },
@@ -569,7 +635,7 @@
    "s": "theory"
   },
   {
-   "t": "始终保持共产党人政治本色",
+   "t": "| 始终保持共产党人政治本色",
    "u": "http://theory.people.com.cn/n1/2026/1225/c40531-40857711.html",
    "d": "2026-12-25",
    "s": "theory"
@@ -701,70 +767,40 @@
    "s": "theory"
   },
   {
-   "t": "| 以强大的健康管理能力夯实健康中国根基",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856301.html",
-   "d": "2026-12-23",
-   "s": "theory"
+   "t": "把加强党性修养作为终身课题（思想纵横）",
+   "u": "http://dangjian.people.com.cn/n1/2026/1228/c117092-40858917.html",
+   "d": "2026-12-28",
+   "s": "dangjian"
   },
   {
-   "t": "加强和创新卫生援外工作（治理之道）",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856300.html",
-   "d": "2026-12-23",
-   "s": "theory"
+   "t": "村支书说说心里话：这一年，我们村有哪些新变化",
+   "u": "http://dangjian.people.com.cn/n1/2026/1228/c117092-40858922.html",
+   "d": "2026-12-28",
+   "s": "dangjian"
   },
   {
-   "t": "以纯正道德品质涵养党性内在自觉",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856345.html",
-   "d": "2026-12-23",
-   "s": "theory"
+   "t": "增强干部干事创业本领",
+   "u": "http://dangjian.people.com.cn/n1/2026/1228/c117092-40858900.html",
+   "d": "2026-12-28",
+   "s": "dangjian"
   },
   {
-   "t": "突出抓好新兴领域党的建设",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856252.html",
-   "d": "2026-12-23",
-   "s": "theory"
+   "t": "把加强党性修养作为终身课题",
+   "u": "http://dangjian.people.com.cn/n1/2026/1228/c117092-40858894.html",
+   "d": "2026-12-28",
+   "s": "dangjian"
   },
   {
-   "t": "坚持民主集中制的历史逻辑与时代要求",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856249.html",
-   "d": "2026-12-23",
-   "s": "theory"
+   "t": "要敢于在化解矛盾中担当作为",
+   "u": "http://dangjian.people.com.cn/n1/2026/1228/c117092-40858869.html",
+   "d": "2026-12-28",
+   "s": "dangjian"
   },
   {
-   "t": "以扎实举措夯实崇廉拒腐思想根基",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856246.html",
-   "d": "2026-12-23",
-   "s": "theory"
-  },
-  {
-   "t": "积极扩大新动能领域有效投资",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856299.html",
-   "d": "2026-12-23",
-   "s": "theory"
-  },
-  {
-   "t": "破除妨碍城乡要素双向流动壁垒",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856261.html",
-   "d": "2026-12-23",
-   "s": "theory"
-  },
-  {
-   "t": "“双一流”高校需以学科前瞻布局引领新质生产力发展方向",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856247.html",
-   "d": "2026-12-23",
-   "s": "theory"
-  },
-  {
-   "t": "人民论坛每日推荐（5篇）",
-   "u": "http://theory.people.com.cn/n1/2026/1223/c40531-40856298.html",
-   "d": "2026-12-23",
-   "s": "theory"
-  },
-  {
-   "t": "提高文化原创能力 构筑起新时代的文艺高…",
-   "u": "http://theory.people.com.cn/n1/2026/1222/c40531-40855550.html",
-   "d": "2026-12-22",
-   "s": "theory"
+   "t": "上岗先淬火 起步先铸魂",
+   "u": "http://dangjian.people.com.cn/n1/2026/1228/c117092-40858887.html",
+   "d": "2026-12-28",
+   "s": "dangjian"
   },
   {
    "t": "始终保持共产党人政治本色（思想纵横）",
@@ -809,8 +845,14 @@
    "s": "dangjian"
   },
   {
-   "t": "书记打擂 实干争先",
+   "t": "重庆忠县育强带头人队伍：书记打擂 实干争先",
    "u": "http://dangjian.people.com.cn/n1/2026/1225/c117092-40858003.html",
+   "d": "2026-12-25",
+   "s": "dangjian"
+  },
+  {
+   "t": "山西推动党员教育提质增效：办好党员身边课堂",
+   "u": "http://dangjian.people.com.cn/n1/2026/1225/c117092-40858002.html",
    "d": "2026-12-25",
    "s": "dangjian"
   },
@@ -833,7 +875,7 @@
    "s": "dangjian"
   },
   {
-   "t": "以高质量党建引领高质量服务保障国家粮食安全",
+   "t": "以高质量党建引领高质量服务保障国家…",
    "u": "http://dangjian.people.com.cn/n1/2026/1224/c117092-40857136.html",
    "d": "2026-12-24",
    "s": "dangjian"
@@ -965,46 +1007,52 @@
    "s": "dangjian"
   },
   {
-   "t": "围桌议民事 合力解民忧",
-   "u": "http://dangjian.people.com.cn/n1/2026/1222/c117092-40855808.html",
-   "d": "2026-12-22",
-   "s": "dangjian"
+   "t": "人民锐评： 把善意转化为善行",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858716.html",
+   "d": "2026-12-28",
+   "s": "opinion"
   },
   {
-   "t": "石家庄画准干部立体像：提升考察穿透力“颗粒度”",
-   "u": "http://dangjian.people.com.cn/n1/2026/1222/c117092-40855806.html",
-   "d": "2026-12-22",
-   "s": "dangjian"
+   "t": "把加强党性修养作为终身课题",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c461530-40858723.html",
+   "d": "2026-12-28",
+   "s": "opinion"
   },
   {
-   "t": "擦亮对党忠诚的政治底色",
-   "u": "http://dangjian.people.com.cn/n1/2026/1221/c117092-40854890.html",
-   "d": "2026-12-21",
-   "s": "dangjian"
+   "t": "促进数据安全治理从应对型向预防型转变",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c461530-40858724.html",
+   "d": "2026-12-28",
+   "s": "opinion"
   },
   {
-   "t": "在实践中总结经验把握规律",
-   "u": "http://dangjian.people.com.cn/n1/2026/1221/c117092-40854883.html",
-   "d": "2026-12-21",
-   "s": "dangjian"
+   "t": "立己达人，赋能全球发展的合作力",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858710.html",
+   "d": "2026-12-28",
+   "s": "opinion"
   },
   {
-   "t": "锤炼善作善成的实干本领",
-   "u": "http://dangjian.people.com.cn/n1/2026/1221/c117092-40854861.html",
-   "d": "2026-12-21",
-   "s": "dangjian"
+   "t": "从红苹果到红树林",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858715.html",
+   "d": "2026-12-28",
+   "s": "opinion"
   },
   {
-   "t": "把准方向不缺位不越位",
-   "u": "http://dangjian.people.com.cn/n1/2026/1221/c117092-40855094.html",
-   "d": "2026-12-21",
-   "s": "dangjian"
+   "t": "相向而行，读懂世界眼中的中国",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c1003-40858742.html",
+   "d": "2026-12-28",
+   "s": "opinion"
   },
   {
-   "t": "山东烟台建强乡镇党校矩阵：一镇一特色 阵地往下沉",
-   "u": "http://dangjian.people.com.cn/n1/2026/1221/c117092-40855103.html",
-   "d": "2026-12-21",
-   "s": "dangjian"
+   "t": "环球时报社评：日本“海外拜鬼”露出认知战獠牙",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c1003-40858692.html",
+   "d": "2026-12-28",
+   "s": "opinion"
+  },
+  {
+   "t": "产业和就业当算“一本账”",
+   "u": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858714.html",
+   "d": "2026-12-28",
+   "s": "opinion"
   },
   {
    "t": "以身作则 真抓实干（今日谈）",
@@ -1196,54 +1244,6 @@
    "t": "不怕疲劳 一鼓作气（今日谈）",
    "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856094.html",
    "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "稳实力，中国贡献给世界的公共产品（和音）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856087.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "二点六亿里，藏着超大规模市场潜力（经济时评）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856051.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "助农直销“纾困”更需“解困”（民生观）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856049.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "壹时评：家政业“员工制”如何行稳致远？",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c223228-40856505.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "人民锐评：借直播打赏洗钱？红线绝不可触碰",
-   "u": "http://opinion.people.com.cn/n1/2026/1222/c436867-40855614.html",
-   "d": "2026-12-22",
-   "s": "opinion"
-  },
-  {
-   "t": "用中华优秀传统文化涵养党性",
-   "u": "http://opinion.people.com.cn/n1/2026/1222/c461529-40855261.html",
-   "d": "2026-12-22",
-   "s": "opinion"
-  },
-  {
-   "t": "涵养面向未来的创新素养",
-   "u": "http://opinion.people.com.cn/n1/2026/1222/c461529-40855279.html",
-   "d": "2026-12-22",
-   "s": "opinion"
-  },
-  {
-   "t": "乡土治理，贵在情理兼顾（纵横）",
-   "u": "http://opinion.people.com.cn/n1/2026/1222/c461529-40855300.html",
-   "d": "2026-12-22",
    "s": "opinion"
   }
  ]
