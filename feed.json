@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-28T13:15:36.933Z",
- "checked": "2026-12-28T13:15:36.933Z",
+ "updated": "2026-12-29T04:14:13.367Z",
+ "checked": "2026-12-29T04:14:13.367Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 80,
+   "got": 78,
    "count": 40
   },
   {
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 36,
+   "got": 37,
    "count": 40
   },
   {
@@ -41,11 +41,77 @@
    "name": "人民网·观点",
    "home": "http://opinion.people.com.cn/",
    "ok": true,
-   "got": 55,
+   "got": 52,
    "count": 40
   }
  ],
  "items": [
+  {
+   "t": "中央军委部署军队出席党的二十一大代表选举工作",
+   "u": "https://www.qstheory.cn/20261229/9f0657da725e458793215df87b853605/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "从三大优势看我国高质量发展的确定性",
+   "u": "https://www.qstheory.cn/20261229/5c201232c6a247c89e8010e5bce5d496/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "胸怀天下，为完善全球治理汇智聚力",
+   "u": "https://www.qstheory.cn/20261229/7d949da815644bc0864a7ce1461cd95b/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "2026世界年度账单出炉：150亿世界杯进项、483亿军费支出、1.18亿人背井离乡……还有多少“挂账”留给2027？",
+   "u": "https://www.qstheory.cn/20261229/77971d1524a4498a8e5932124e5094f6/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "联合国安理会将就古巴局势举行紧急会议",
+   "u": "https://www.qstheory.cn/20261229/1d44d2b6b9014fbdb3097248e16b8edc/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "特朗普威胁“并未结束”，古巴大规模示威：不惧胁迫、恫吓！",
+   "u": "https://www.qstheory.cn/20261229/e0857ea3b8bf46009a31d3243669b3ff/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "汽车出口破千万辆，美妆走进顶级百货：中国品牌正在全球 “集体出圈”",
+   "u": "https://www.qstheory.cn/20261229/51750c7a3c154d5a8fc9040ef3783678/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "全国铁路定新图开新线 流动中国添活力",
+   "u": "https://www.qstheory.cn/20261229/d8fa6469f78a4910bca971d1ae023b3a/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "国产固定翼飞机完成南极首飞",
+   "u": "https://www.qstheory.cn/20261229/58affc7fbb8c4003a63f52c2b826df09/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "120名企业家成同学，聚合力共谋发展新篇",
+   "u": "https://www.qstheory.cn/20261229/9695d62512c44684a3c47f070d583868/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
+  {
+   "t": "国家统计局：经最终核实2025年GDP现价总量为1400573亿元",
+   "u": "https://www.qstheory.cn/20261229/719dbaf39af0473b860b088cbe27dd7a/c.html",
+   "d": "2026-12-29",
+   "s": "qstheory"
+  },
   {
    "t": "总书记的2026，一瞬一帧的印记",
    "u": "https://www.qstheory.cn/20261228/bc56e662f33548b3bfd59abd4a8ce827/c.html",
@@ -113,7 +179,7 @@
    "s": "qstheory"
   },
   {
-   "t": "以艺通心、美美与共",
+   "t": "求是网评论员：以艺通心、美美与共",
    "u": "https://www.qstheory.cn/20261228/2caa3c82a1b543d699ebd0cea3b85849/c.html",
    "d": "2026-12-28",
    "s": "qstheory"
@@ -218,72 +284,6 @@
    "t": "增强文艺创新创造活力",
    "u": "https://www.qstheory.cn/20261227/56ab1a51229c47019600b8218442cd52/c.html",
    "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响",
-   "u": "https://www.qstheory.cn/20261226/feec880053874f4f828f1fa7af8c5345/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "坚持统筹近中远 一体贯通谋发展——学习领会中央经济工作会议精神述评之六",
-   "u": "https://www.qstheory.cn/20261226/fb883db429634a21be87a98eb00ae9b4/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "推动经济持续向新向优向好发展",
-   "u": "https://www.qstheory.cn/20261226/190c1147dea54e8099d58be2c971c055/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "财政政策如何更加积极有效",
-   "u": "https://www.qstheory.cn/20261226/ad54842e38794e06a47851a67572cef6/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "中国人民银行：推动货币政策操作框架改革完善",
-   "u": "https://www.qstheory.cn/20261226/ba0a1cf81e3b425d85a38a67c5bdd9dc/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "多用途预付卡新规明年6月1日起施行",
-   "u": "https://www.qstheory.cn/20261226/6ee543df10fa41579574e7a997b7d50a/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "事关县城黑臭水体治理，多部门将开展联合攻坚",
-   "u": "https://www.qstheory.cn/20261226/ca836f343c8a4727a1da1cbef57e6290/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "年终购物车，有啥新变化？",
-   "u": "https://www.qstheory.cn/20261226/e3e94f64e45b4b3589255dade4259c92/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "报告显示：中国持续保持全球第一制造大国地位",
-   "u": "https://www.qstheory.cn/20261226/704e75d7a15d4e4dbb1647b711d01e0d/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "建设现代化产业体系为什么要因地制宜",
-   "u": "https://www.qstheory.cn/20261226/97cc63d0d2094275ada56a9eb87cd9a0/c.html",
-   "d": "2026-12-26",
-   "s": "qstheory"
-  },
-  {
-   "t": "深入生活、精耕细作，推出更多精品力作",
-   "u": "https://www.qstheory.cn/20261226/55f45d00c4f7455792041456ef4f1cbd/c.html",
-   "d": "2026-12-26",
    "s": "qstheory"
   },
   {
@@ -527,6 +527,48 @@
    "s": "12371"
   },
   {
+   "t": "从三大优势看我国高质量发展的确定性（深入学习贯彻习近平新时代中国特色社会主义思想）",
+   "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859761.html",
+   "d": "2026-12-29",
+   "s": "theory"
+  },
+  {
+   "t": "年轻干部不能搞自我设计（思想纵横）",
+   "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859759.html",
+   "d": "2026-12-29",
+   "s": "theory"
+  },
+  {
+   "t": "加强新时代青少年法治宣传教育（专题深思）",
+   "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859758.html",
+   "d": "2026-12-29",
+   "s": "theory"
+  },
+  {
+   "t": "“坚持以上率下”的科学内涵、价值意义与实践要求",
+   "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859636.html",
+   "d": "2026-12-29",
+   "s": "theory"
+  },
+  {
+   "t": "在动态平衡中统筹金融开放和安全",
+   "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859653.html",
+   "d": "2026-12-29",
+   "s": "theory"
+  },
+  {
+   "t": "健全适应新型能源体系的市场和价格机制",
+   "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859646.html",
+   "d": "2026-12-29",
+   "s": "theory"
+  },
+  {
+   "t": "探索数智化赋能文化建设的有效路径",
+   "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859650.html",
+   "d": "2026-12-29",
+   "s": "theory"
+  },
+  {
    "t": "促进全球增长的中国主张（深入学习贯彻习近平新时代中国特色社会主义思想）",
    "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858923.html",
    "d": "2026-12-28",
@@ -725,46 +767,28 @@
    "s": "theory"
   },
   {
-   "t": "走好新时代党的群众路线",
-   "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857048.html",
-   "d": "2026-12-24",
-   "s": "theory"
+   "t": "11月全国查处违反中央八项规定精神问题43332…",
+   "u": "http://dangjian.people.com.cn/n1/2026/1229/c117092-40859690.html",
+   "d": "2026-12-29",
+   "s": "dangjian"
   },
   {
-   "t": "人文经济的丰富内涵和发展路径",
-   "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857059.html",
-   "d": "2026-12-24",
-   "s": "theory"
+   "t": "“坚持以上率下”的科学内涵、价值意义与实践要求",
+   "u": "http://dangjian.people.com.cn/n1/2026/1229/c117092-40859628.html",
+   "d": "2026-12-29",
+   "s": "dangjian"
   },
   {
-   "t": "架起科技创新与产业创新高效通道",
-   "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857057.html",
-   "d": "2026-12-24",
-   "s": "theory"
+   "t": "加强斗争精神和斗争本领养成（金台潮声·党性修养系列谈…",
+   "u": "http://dangjian.people.com.cn/n1/2026/1229/c117092-40859707.html",
+   "d": "2026-12-29",
+   "s": "dangjian"
   },
   {
-   "t": "以系统性变革提升主流媒体的舆论引导力",
-   "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857055.html",
-   "d": "2026-12-24",
-   "s": "theory"
-  },
-  {
-   "t": "用好长征公园，感悟伟大精神力量",
-   "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857051.html",
-   "d": "2026-12-24",
-   "s": "theory"
-  },
-  {
-   "t": "科技应更好成就文艺之“美”",
-   "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857052.html",
-   "d": "2026-12-24",
-   "s": "theory"
-  },
-  {
-   "t": "人民论坛每日推荐（5篇）",
-   "u": "http://theory.people.com.cn/n1/2026/1224/c40531-40857116.html",
-   "d": "2026-12-24",
-   "s": "theory"
+   "t": "以良好形象凝心聚力",
+   "u": "http://dangjian.people.com.cn/n1/2026/1229/c117092-40859654.html",
+   "d": "2026-12-29",
+   "s": "dangjian"
   },
   {
    "t": "把加强党性修养作为终身课题（思想纵横）",
@@ -983,31 +1007,49 @@
    "s": "dangjian"
   },
   {
-   "t": "上海市长宁区：党员干部沉一线 企业办事少“跑腿”",
-   "u": "http://dangjian.people.com.cn/n1/2026/1222/c117092-40855547.html",
-   "d": "2026-12-22",
-   "s": "dangjian"
+   "t": "人民锐评：尊师重道不应用礼品来衡量",
+   "u": "http://opinion.people.com.cn/n1/2026/1229/c461529-40859480.html",
+   "d": "2026-12-29",
+   "s": "opinion"
   },
   {
-   "t": "写好用好组织鉴定",
-   "u": "http://dangjian.people.com.cn/n1/2026/1222/c117092-40855559.html",
-   "d": "2026-12-22",
-   "s": "dangjian"
+   "t": "加强新时代青少年法治宣传教育",
+   "u": "http://opinion.people.com.cn/n1/2026/1229/c461530-40859487.html",
+   "d": "2026-12-29",
+   "s": "opinion"
   },
   {
-   "t": "融入新家园 有了新营生（党旗在基…",
-   "u": "http://dangjian.people.com.cn/n1/2026/1222/c117092-40855605.html",
-   "d": "2026-12-22",
-   "s": "dangjian"
+   "t": "胸怀天下，为完善全球治理汇智聚力",
+   "u": "http://opinion.people.com.cn/n1/2026/1229/c461529-40859466.html",
+   "d": "2026-12-29",
+   "s": "opinion"
   },
   {
-   "t": "党委会上，书记率先发言之后",
-   "u": "http://dangjian.people.com.cn/n1/2026/1222/c117092-40855568.html",
-   "d": "2026-12-22",
-   "s": "dangjian"
+   "t": "年轻干部不能搞自我设计",
+   "u": "http://opinion.people.com.cn/n1/2026/1229/c461530-40859486.html",
+   "d": "2026-12-29",
+   "s": "opinion"
   },
   {
-   "t": "人民锐评： 把善意转化为善行",
+   "t": "别怕，“还有我们”",
+   "u": "http://opinion.people.com.cn/n1/2026/1229/c461529-40859479.html",
+   "d": "2026-12-29",
+   "s": "opinion"
+  },
+  {
+   "t": "人人都是营商环境",
+   "u": "http://opinion.people.com.cn/n1/2026/1229/c461529-40859478.html",
+   "d": "2026-12-29",
+   "s": "opinion"
+  },
+  {
+   "t": "人民锐评：山寨App为何能大摇大摆“上架”？",
+   "u": "http://opinion.people.com.cn/n1/2026/1229/c436867-40859826.html",
+   "d": "2026-12-29",
+   "s": "opinion"
+  },
+  {
+   "t": "人民锐评：把善意转化为善行",
    "u": "http://opinion.people.com.cn/n1/2026/1228/c461529-40858716.html",
    "d": "2026-12-28",
    "s": "opinion"
@@ -1202,48 +1244,6 @@
    "t": "和偏见较劲，用本事说话",
    "u": "http://opinion.people.com.cn/n1/2026/1224/c461529-40856839.html",
    "d": "2026-12-24",
-   "s": "opinion"
-  },
-  {
-   "t": "心灵映万象，真诚动人心",
-   "u": "http://opinion.people.com.cn/n1/2026/1224/c461529-40856840.html",
-   "d": "2026-12-24",
-   "s": "opinion"
-  },
-  {
-   "t": "人民锐评：别被年龄焦虑翻炒夺走注意力",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c436867-40856395.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "勇于开拓“新戏路”（评论员观察）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856070.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "读懂人民城市发展新脉动（现场评论）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856068.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "斩断恶意差评的“黑手”（人民时评）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856069.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "中国制造为何总能供得上（纵横）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856066.html",
-   "d": "2026-12-23",
-   "s": "opinion"
-  },
-  {
-   "t": "不怕疲劳 一鼓作气（今日谈）",
-   "u": "http://opinion.people.com.cn/n1/2026/1223/c461529-40856094.html",
-   "d": "2026-12-23",
    "s": "opinion"
   }
  ]
