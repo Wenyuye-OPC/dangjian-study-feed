@@ -1,8 +1,8 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2026-12-30T02:44:34.194Z",
- "checked": "2026-12-30T02:44:34.194Z",
+ "updated": "2026-12-30T11:56:55.207Z",
+ "checked": "2026-12-30T11:56:55.207Z",
  "sources": [
   {
    "id": "qstheory",
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 39,
+   "got": 36,
    "count": 40
   },
   {
@@ -33,7 +33,7 @@
    "name": "人民网·党建",
    "home": "http://dangjian.people.com.cn/",
    "ok": true,
-   "got": 45,
+   "got": 44,
    "count": 40
   },
   {
@@ -46,6 +46,102 @@
   }
  ],
  "items": [
+  {
+   "t": "国家主席习近平将发表二〇二七年新年贺词",
+   "u": "https://www.qstheory.cn/20261230/7755ebc1846940d2870336df440bc28e/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "2026，总书记治国理政的难忘瞬间",
+   "u": "https://www.qstheory.cn/20261230/fb63e5d1172c414cbe582ee30665cf50/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "包容增长，让发展成果更多更公平惠及各国人民",
+   "u": "https://www.qstheory.cn/20261230/cb5a5b6d154d4a0989b3fa90c5343718/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "彰显引领全球治理体系变革的中国担当",
+   "u": "https://www.qstheory.cn/20261230/01979b54e3364639b7037f3a8de8cc98/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "中国代表当场驳斥美方涉古巴无端指控",
+   "u": "https://www.qstheory.cn/20261230/574e79d602d648dfa7f4507229a9d796/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "特朗普称美古正在谈判 进展“非常顺利”",
+   "u": "https://www.qstheory.cn/20261230/b3f7e3a6ab814cb99c22100eb73c4f79/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "8个单抗品种集采开标 将惠及更多肿瘤患者",
+   "u": "https://www.qstheory.cn/20261230/60f0781cae4141f198bed74fe5788b4a/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "从“有房住”到“住好房”，“好房子”激活消费新动能",
+   "u": "https://www.qstheory.cn/20261230/a9d909748ed24e4695ab7a72481a88e9/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "持续发力促内需 财金协同政策再优化",
+   "u": "https://www.qstheory.cn/20261230/d42ad9d350e142f38738bfb8e4fd955b/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "2027年“两新”政策发布",
+   "u": "https://www.qstheory.cn/20261230/530e347a04c24f28a81cd9b587a6e226/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "元旦假期日均出入境旅客将达236万人次 较去年同期增长7%",
+   "u": "https://www.qstheory.cn/20261230/73c1bbbabcbd42fe9b4f3911344e91ce/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "2026年中国航天发射次数达99次 创历史新高",
+   "u": "https://www.qstheory.cn/20261230/414ed076295a4f93ad3634fb731c9ffe/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "中东之变的走势观察",
+   "u": "https://www.qstheory.cn/20261230/4a7c50ecb8134b1a9eb34b0f1032f114/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "以艺通心、美美与共",
+   "u": "https://www.qstheory.cn/20261230/eaf6481f18d0486f94f7e6c76ee0747a/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "中东不靖，世界难安",
+   "u": "https://www.qstheory.cn/20261230/89a90ae206d64456935bdf227df8dd86/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
+  {
+   "t": "让政治掮客、政治骗子“无人可骗”“无处藏身”“无计可施”",
+   "u": "https://www.qstheory.cn/20261230/a784ab9667cb41289bc2e7b4e434cfb9/c.html",
+   "d": "2026-12-30",
+   "s": "qstheory"
+  },
   {
    "t": "中央军委部署军队出席党的二十一大代表选举工作",
    "u": "https://www.qstheory.cn/20261229/9f0657da725e458793215df87b853605/c.html",
@@ -188,102 +284,6 @@
    "t": "商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
    "u": "https://www.qstheory.cn/20261228/e943adfb54be4c8f898a4249ded70d90/c.html",
    "d": "2026-12-28",
-   "s": "qstheory"
-  },
-  {
-   "t": "哪些职业资格证书可享个税专项附加扣除",
-   "u": "https://www.qstheory.cn/20261228/8252edeaf32940c4983c0b8b8fa952a5/c.html",
-   "d": "2026-12-28",
-   "s": "qstheory"
-  },
-  {
-   "t": "求是网评论员：以艺通心、美美与共",
-   "u": "https://www.qstheory.cn/20261228/2caa3c82a1b543d699ebd0cea3b85849/c.html",
-   "d": "2026-12-28",
-   "s": "qstheory"
-  },
-  {
-   "t": "当前中东正经历大动荡大调整大分化",
-   "u": "https://www.qstheory.cn/20261228/e4d51f359c77430088ba3e3c091ee236/c.html",
-   "d": "2026-12-28",
-   "s": "qstheory"
-  },
-  {
-   "t": "中国特色的社会帮扶为什么行？",
-   "u": "https://www.qstheory.cn/20261228/571cbeee980446c7920cd880a93b52c2/c.html",
-   "d": "2026-12-28",
-   "s": "qstheory"
-  },
-  {
-   "t": "优秀文艺作品离不开优秀传统文化的丰厚滋养",
-   "u": "https://www.qstheory.cn/20261228/bd7259abc48848329a08e6324d27384e/c.html",
-   "d": "2026-12-28",
-   "s": "qstheory"
-  },
-  {
-   "t": "牢固树立马克思主义文艺观",
-   "u": "https://www.qstheory.cn/20261228/d1845fc7c210401aa8e5808a02161d94/c.html",
-   "d": "2026-12-28",
-   "s": "qstheory"
-  },
-  {
-   "t": "习近平主席促进中外人民友好事业谱新篇",
-   "u": "https://www.qstheory.cn/20261227/48430617794c46a0afd74b3503c6fbee/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "相向而行 为世界能源格局注入稳定力量",
-   "u": "https://www.qstheory.cn/20261227/99825489a08d4216865be4f4e632d001/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "破除卡点堵点，变潜力为势能",
-   "u": "https://www.qstheory.cn/20261227/c982372d07024889a4ed1805e00088d8/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "护佑安宁，做世界和平的建设者",
-   "u": "https://www.qstheory.cn/20261227/bb00695297d543a2ac07b0f333fee0eb/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "新时代推进城乡融合发展的理论创新",
-   "u": "https://www.qstheory.cn/20261227/0cb6a2ec8cef4238bd11f1c31c66ebc9/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动",
-   "u": "https://www.qstheory.cn/20261227/39df98d3c9a64d60bd6599ec0d8cb6be/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "做好元旦春节期间正风肃纪工作 中纪委印发通知",
-   "u": "https://www.qstheory.cn/20261227/05a4cbb92e3f4701ac88d8472b0a8f89/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "工业和信息化部：明年全力保持工业经济平稳增长",
-   "u": "https://www.qstheory.cn/20261227/807649adfd0244b19cf69a408c39ea45/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "到2030年工伤保险参保人数力争达3.45亿人",
-   "u": "https://www.qstheory.cn/20261227/1537938b3aae44c5a76d2db1a69ba6c1/c.html",
-   "d": "2026-12-27",
-   "s": "qstheory"
-  },
-  {
-   "t": "到2030年全国居民健康素养水平力争提升到40%",
-   "u": "https://www.qstheory.cn/20261227/0d41ac815c074f34923a4241636cf9fb/c.html",
-   "d": "2026-12-27",
    "s": "qstheory"
   },
   {
@@ -455,6 +455,12 @@
    "s": "12371"
   },
   {
+   "t": "如何理解增强党性是全面从严治党的根本性任务",
+   "u": "https://www.12371.cn/2026/12/13/ARTI1797138900176756.shtml",
+   "d": "2026-12-13",
+   "s": "12371"
+  },
+  {
    "t": "中管干部学习贯彻党的二十届五中全会精神研讨班 在京举办 蔡奇出席开班式并讲话",
    "u": "https://www.12371.cn/2026/12/11/ARTI1796984701203788.shtml",
    "d": "2026-12-11",
@@ -518,12 +524,6 @@
    "t": "习近平：在中国文联十二大、中国作协十一大开幕式上的讲话",
    "u": "https://www.12371.cn/2026/12/08/ARTI1796720355117865.shtml",
    "d": "2026-12-08",
-   "s": "12371"
-  },
-  {
-   "t": "中共中央政治局召开会议 分析研究2027年经济工作研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
-   "u": "https://www.12371.cn/2026/12/07/ARTI1796623919675265.shtml",
-   "d": "2026-12-07",
    "s": "12371"
   },
   {
@@ -593,7 +593,19 @@
    "s": "theory"
   },
   {
-   "t": "从三大优势看我国高质量发展的确定性（深入学习贯彻习近平新时代中国特色社会主义思想）",
+   "t": "文化遗产是民族自信的深厚底气",
+   "u": "http://theory.people.com.cn/n1/2026/1230/c40531-40860345.html",
+   "d": "2026-12-30",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2026/1230/c40531-40860425.html",
+   "d": "2026-12-30",
+   "s": "theory"
+  },
+  {
+   "t": "从三大优势看我国高质量发展的确定性（…",
    "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859761.html",
    "d": "2026-12-29",
    "s": "theory"
@@ -605,7 +617,7 @@
    "s": "theory"
   },
   {
-   "t": "加强新时代青少年法治宣传教育（专题深思）",
+   "t": "| 加强新时代青少年法治宣传教育",
    "u": "http://theory.people.com.cn/n1/2026/1229/c40531-40859758.html",
    "d": "2026-12-29",
    "s": "theory"
@@ -752,18 +764,6 @@
    "t": "人民论坛每日推荐（5篇）",
    "u": "http://theory.people.com.cn/n1/2026/1226/c40531-40858267.html",
    "d": "2026-12-26",
-   "s": "theory"
-  },
-  {
-   "t": "学好用好《习近平文化文选》 扎实推进文化强国建设",
-   "u": "http://theory.people.com.cn/n1/2026/1225/c40531-40857712.html",
-   "d": "2026-12-25",
-   "s": "theory"
-  },
-  {
-   "t": "| 始终保持共产党人政治本色",
-   "u": "http://theory.people.com.cn/n1/2026/1225/c40531-40857711.html",
-   "d": "2026-12-25",
    "s": "theory"
   },
   {
