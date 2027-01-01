@@ -1,8 +1,8 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2027-01-01T02:47:14.265Z",
- "checked": "2027-01-01T02:47:14.265Z",
+ "updated": "2027-01-01T12:53:53.245Z",
+ "checked": "2027-01-01T12:53:53.245Z",
  "sources": [
   {
    "id": "qstheory",
@@ -46,6 +46,24 @@
   }
  ],
  "items": [
+  {
+   "t": "习近平向瑞士新任联邦主席卡西斯致贺电",
+   "u": "https://www.qstheory.cn/20270101/74706ac36e5c4c37a53cf621ceaff573/c.html",
+   "d": "2027-01-01",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平总书记贺信为国际传播事业发展指明方向",
+   "u": "https://www.qstheory.cn/20270101/f1d312b250b64a0a9bb8d0ff6099d220/c.html",
+   "d": "2027-01-01",
+   "s": "qstheory"
+  },
+  {
+   "t": "【新闻联播】《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
+   "u": "https://www.qstheory.cn/20270101/7234c68121e843e598a7dd9f04f62d8c/c.html",
+   "d": "2027-01-01",
+   "s": "qstheory"
+  },
   {
    "t": "《求是》社论：以历史主动精神谱写强党强国新篇章",
    "u": "https://www.qstheory.cn/20261231/ca5d6528ea434d4cb2dc7db0695199fd/c.html",
@@ -265,24 +283,6 @@
   {
    "t": "老工业基地焕新之路：济南先进制造业发展调查",
    "u": "https://www.qstheory.cn/20261231/82fb8eaecfe44889bbf1912e3efb8c0a/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "如何理解坚持制度治党、依规治党",
-   "u": "https://www.qstheory.cn/20261231/0d950e4a235844b39d12cea9feeaedbc/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "党性鉴别应重日常",
-   "u": "https://www.qstheory.cn/20261231/302e4eecce6a43b6b0c703224baf0a64/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "大力推动文化遗产系统性保护",
-   "u": "https://www.qstheory.cn/20261231/7eac4c4bab464bbf856ad10938a07f95/c.html",
    "d": "2026-12-31",
    "s": "qstheory"
   },
@@ -1013,6 +1013,12 @@
    "s": "opinion"
   },
   {
+   "t": "壹时评：点亮千家万户的那盏灯",
+   "u": "http://opinion.people.com.cn/n1/2027/0101/c223228-40861910.html",
+   "d": "2027-01-01",
+   "s": "opinion"
+  },
+  {
    "t": "人民锐评：别翻炒年龄焦虑",
    "u": "http://opinion.people.com.cn/n1/2026/1231/c461529-40860867.html",
    "d": "2026-12-31",
@@ -1237,12 +1243,6 @@
   {
    "t": "人民锐评：“寒门注定AI贫困”？防止教育出现数智鸿沟",
    "u": "http://opinion.people.com.cn/n1/2026/1225/c436867-40857846.html",
-   "d": "2026-12-25",
-   "s": "opinion"
-  },
-  {
-   "t": "壹时评：AI好物走俏，消费向新而行",
-   "u": "http://opinion.people.com.cn/n1/2026/1225/c223228-40857997.html",
    "d": "2026-12-25",
    "s": "opinion"
   }
