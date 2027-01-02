@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2027-01-02T02:43:10.293Z",
- "checked": "2027-01-02T02:43:10.293Z",
+ "updated": "2027-01-02T11:33:29.006Z",
+ "checked": "2027-01-02T11:33:29.006Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 81,
+   "got": 84,
    "count": 40
   },
   {
@@ -46,6 +46,36 @@
   }
  ],
  "items": [
+  {
+   "t": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+   "u": "https://www.qstheory.cn/20270102/01b4fad72cf743f4899499320dcd4cc6/c.html",
+   "d": "2027-01-02",
+   "s": "qstheory"
+  },
+  {
+   "t": "总书记旗帜鲜明回答全面从严治党“五问”",
+   "u": "https://www.qstheory.cn/20270102/7e94d2aa89d94fe2b6246fafdfe02450/c.html",
+   "d": "2027-01-02",
+   "s": "qstheory"
+  },
+  {
+   "t": "以习近平同志为核心的党中央“十五五”开局之年治国理政纪实",
+   "u": "https://www.qstheory.cn/20270102/c84b7fbb61704df3a2f86cefeb2395ee/c.html",
+   "d": "2027-01-02",
+   "s": "qstheory"
+  },
+  {
+   "t": "习近平总书记在全国政协新年茶话会上的重要讲话激励广大干部群众满怀信心昂扬奋进",
+   "u": "https://www.qstheory.cn/20270102/f6766b7cdcbd41b38a51f690815b9092/c.html",
+   "d": "2027-01-02",
+   "s": "qstheory"
+  },
+  {
+   "t": "求是微视频 | 战略抉择",
+   "u": "https://www.qstheory.cn/20270102/b6388d788aa8468d8a9142ac49011c01/c.html",
+   "d": "2027-01-02",
+   "s": "qstheory"
+  },
   {
    "t": "习近平向瑞士新任联邦主席卡西斯致贺电",
    "u": "https://www.qstheory.cn/20270101/74706ac36e5c4c37a53cf621ceaff573/c.html",
@@ -253,36 +283,6 @@
   {
    "t": "关注提振消费 | 积极开拓消费扩容提质新路子",
    "u": "https://www.qstheory.cn/20261231/01e5aa1f0095474b8cfc67ee5cdfacf0/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "构筑起新时代的文艺高峰",
-   "u": "https://www.qstheory.cn/20261231/ac355bf160f5432ab69df7a707bb556c/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "外交部介绍2026年中国外交工作进展：七大亮点举世瞩目",
-   "u": "https://www.qstheory.cn/20261231/7462d7feace74a2ca37a455d703a5f03/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "经济日报推出2026十大国际经济新闻",
-   "u": "https://www.qstheory.cn/20261231/a915b68d66dc4d31a0dc6b9dd48d682a/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "2027年1月1日起，一批国家标准将实施",
-   "u": "https://www.qstheory.cn/20261231/b2fa239aec794c5597a1cc92eb8516bc/c.html",
-   "d": "2026-12-31",
-   "s": "qstheory"
-  },
-  {
-   "t": "老工业基地焕新之路：济南先进制造业发展调查",
-   "u": "https://www.qstheory.cn/20261231/82fb8eaecfe44889bbf1912e3efb8c0a/c.html",
    "d": "2026-12-31",
    "s": "qstheory"
   },
