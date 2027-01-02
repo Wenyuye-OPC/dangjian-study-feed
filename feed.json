@@ -1,15 +1,15 @@
 {
  "app": "dangjian-study-feed",
  "ver": 1,
- "updated": "2027-01-01T12:53:53.245Z",
- "checked": "2027-01-01T12:53:53.245Z",
+ "updated": "2027-01-02T02:43:10.293Z",
+ "checked": "2027-01-02T02:43:10.293Z",
  "sources": [
   {
    "id": "qstheory",
    "name": "求是网",
    "home": "https://www.qstheory.cn/",
    "ok": true,
-   "got": 82,
+   "got": 81,
    "count": 40
   },
   {
@@ -25,7 +25,7 @@
    "name": "人民网·理论",
    "home": "http://theory.people.com.cn/",
    "ok": true,
-   "got": 34,
+   "got": 37,
    "count": 40
   },
   {
@@ -527,6 +527,30 @@
    "s": "12371"
   },
   {
+   "t": "管住向企业乱伸手的冲动",
+   "u": "http://theory.people.com.cn/n1/2027/0102/c40531-40862192.html",
+   "d": "2027-01-02",
+   "s": "theory"
+  },
+  {
+   "t": "以人民利益丈量社会进步",
+   "u": "http://theory.people.com.cn/n1/2027/0101/c40531-40861786.html",
+   "d": "2027-01-01",
+   "s": "theory"
+  },
+  {
+   "t": "应对变局塑造高水平开放新格局",
+   "u": "http://theory.people.com.cn/n1/2027/0101/c40531-40861785.html",
+   "d": "2027-01-01",
+   "s": "theory"
+  },
+  {
+   "t": "人民论坛每日推荐（5篇）",
+   "u": "http://theory.people.com.cn/n1/2027/0101/c40531-40861850.html",
+   "d": "2027-01-01",
+   "s": "theory"
+  },
+  {
    "t": "守正创新做好新时代党的新闻舆论工作（深入学习贯彻习近平新时代中国特色社会主义思想）",
    "u": "http://theory.people.com.cn/n1/2026/1231/c40531-40861141.html",
    "d": "2026-12-31",
@@ -739,30 +763,6 @@
   {
    "t": "党的创新理论传播如何做到深入浅出",
    "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858916.html",
-   "d": "2026-12-28",
-   "s": "theory"
-  },
-  {
-   "t": "要敢于在化解矛盾中担当作为",
-   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858846.html",
-   "d": "2026-12-28",
-   "s": "theory"
-  },
-  {
-   "t": "强化宏观政策取向一致性评估的约束力",
-   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858914.html",
-   "d": "2026-12-28",
-   "s": "theory"
-  },
-  {
-   "t": "深化改革提升要素资源配置效率",
-   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858860.html",
-   "d": "2026-12-28",
-   "s": "theory"
-  },
-  {
-   "t": "硬投资软建设服务“一老一小”",
-   "u": "http://theory.people.com.cn/n1/2026/1228/c40531-40858858.html",
    "d": "2026-12-28",
    "s": "theory"
   },
